@@ -1423,5 +1423,32 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "10d2162787d225eb",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": {
+      "name": "Hugging Face Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "",
+    "publishedAt": "2026-03-17T16:37:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.419Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]

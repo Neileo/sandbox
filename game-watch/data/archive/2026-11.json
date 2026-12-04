@@ -105977,5 +105977,373 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "e5677388255aea7b",
+    "title": "十八岁的DNF，正是“想象力”最旺盛的时候？",
+    "url": "http://www.gamelook.com.cn/2026/12/607537/",
+    "source": {
+      "name": "GameLook",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "【GameLook专稿，禁止转载！】 GameLook报道/上周末，一场属于DNF玩家的年度聚会在成都东郊记忆热闹开场。 这片砖红色工业老厂房里，为期两天的 2026DNFU嘉年华...",
+    "publishedAt": "2026-11-30T17:20:28.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:57:00.303Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameLook",
+        "url": "http://www.gamelook.com.cn/2026/12/607537/"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "c874fa3a7bd8a0d0",
+    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+    "source": {
+      "name": "NVIDIA Developer Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...\nTrain Nemotron 3.5 Super VL on a bro",
+    "publishedAt": "2026-11-30T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:56.505Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "NVIDIA Developer Blog",
+        "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d8ce1ccdf4ac4fcb",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": {
+      "name": "Hugging Face Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "",
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.419Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "08fba4038b5b168c",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "source": {
+      "name": "Hugging Face Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "技术趋势",
+    "summary": "",
+    "publishedAt": "2026-11-30T13:56:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.419Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/nvidia/autofa"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6852b0c2f6764cdd",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": {
+      "name": "Hugging Face Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "技术趋势",
+    "summary": "",
+    "publishedAt": "2026-11-30T11:16:32.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.419Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3a3d580cb8a3272c",
+    "title": "《坦克世界》国际冠军赛的中国选手们：热爱代代相传",
+    "url": "http://www.chuapp.com/article/291800.html",
+    "source": {
+      "name": "触乐",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "电竞/直播",
+    "summary": "在从山东开往重庆的路上，大坤觉得自己好像还在开坦克。\n“虽然说手部动的这个动作不一样，但是你脑子和眼睛要做的事都是一样的，”提起每天都得直播玩好几个小时的游戏，大坤说得头头是道，“在车况复杂的路上，你需要提前预判，然后做出躲避或者是超车的决定，就跟玩《坦克世界》一样的。”\n11月28日，2026年《坦克世界》国际冠军赛（WCI）在重庆开赛，作为资深老玩家和被邀请的评论席成员，大坤决定自驾1700多",
+    "publishedAt": "2026-11-30T11:05:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:57:16.321Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "触乐",
+        "url": "http://www.chuapp.com/article/291800.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "3ab935c0939d7a17",
+    "title": "触乐夜话：写在前往重庆的列车上",
+    "url": "http://www.chuapp.com/article/291799.html",
+    "source": {
+      "name": "触乐",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。\n\n来自未来的我：茶颜喝上了，羽绒服还原封不动地待在包里（图/小罗）\n\n此时，我正坐在前往重庆的高铁上。距离终点重庆西站还有一个多小时，窗外的景色开始渐渐被隧道内的黑暗取代，我的网络连接已经不太顺畅，给同事传的图在发送页面转了老半天都发不出去。山城的感觉似乎已经被提前预告了，我有些激动——虽然这并不是我第一次到访重庆。\n这次去重庆的目的和以往都不太",
+    "publishedAt": "2026-11-30T11:05:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:57:16.321Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "触乐",
+        "url": "http://www.chuapp.com/article/291799.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "7b54d39d73dad628",
+    "title": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束",
+    "url": "http://www.gamelook.com.cn/2026/11/607522/",
+    "source": {
+      "name": "GameLook",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "产业动态",
+    "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/11月23日，主打微缩世界、轻社交探索的二游《开放空间》发布停运公告。官方表示，因运营收入难以覆盖研发与服务器开...",
+    "publishedAt": "2026-11-30T11:00:05.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:57:00.303Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameLook",
+        "url": "http://www.gamelook.com.cn/2026/11/607522/"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "c342853d324ffd16",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.377Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/netomi-2026"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "efbb2d6426448f56",
+    "title": "在《GTA 6》里，你甚至可以观鸟",
+    "url": "http://www.chuapp.com/article/291795.html",
+    "source": {
+      "name": "触乐",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "刚收集完一批违禁品，我把那架千疮百孔的水上飞机降落到码头上。接下来，该去观鸟了。\n午夜刚过，我和数百万其他玩家一起，迎来了Rockstar Games旗下热门游戏系列最新作品《侠盗猎车手6》（Grand Theft Auto VI，以下简称《GTA 6》）的发售。这款新作已经在全球掀起热潮，发售当天的收入就超过了18亿美元（数据来源：Sensor Tower）。\n“GTA”系列以其“开放世界”闻名",
+    "publishedAt": "2026-11-30T06:35:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:57:16.321Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "触乐",
+        "url": "http://www.chuapp.com/article/291795.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "bcc17376f6c19c91",
+    "title": "Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation",
+    "url": "https://unity.com/blog/outsight-unity-lidar-simulation",
+    "source": {
+      "name": "Unity Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "技术趋势",
+    "summary": "See how Outsight uses Unity to test LiDAR sensor placement in virtual airports before installation, and how SHIFT Simulator works.",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.430Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Unity Blog",
+        "url": "https://unity.com/blog/outsight-unity-lidar-simulation"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "ed36a6f663ddfbb0",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.377Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a435f3dde9cf1dba",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.377Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "be7729b8e85c215c",
+    "title": "China’s Creature Collector Push",
+    "url": "https://naavik.co/weekly-digest/chinas-creature-collector-push/",
+    "source": {
+      "name": "Naavik",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "In March, Tencent launched its open-world creature-collecting RPG Roco Kingdom: World on PC, Android, iOS, and HarmonyOS. It’s based on Tencent’s 2010 browser Roco Kingdom: World, which saw about 300M",
+    "publishedAt": "2026-11-29T10:49:59.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.901Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Naavik",
+        "url": "https://naavik.co/weekly-digest/chinas-creature-collector-push/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "edaed740a3692733",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": {
+      "name": "Hugging Face Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.419Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/agent-evals-on-the-hub"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9088dc50d2b0e76b",
+    "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
+    "url": "https://unity.com/blog/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
+    "source": {
+      "name": "Unity Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Step-by-step guide to user acquisition (UA) with Unity Ads: set up a campaign, build playable ads, and analyze ROAS in a free video series and ebook.",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-03T23:56:57.430Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Unity Blog",
+        "url": "https://unity.com/blog/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
