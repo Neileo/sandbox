@@ -123634,5 +123634,36 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "8dc667e9d137223d",
+    "title": "November 2026’s top new PC & console games, revealed...",
+    "url": "https://newsletter.gamediscover.co/p/november-2026s-top-new-pc-and-console",
+    "source": {
+      "name": "GameDiscoverCo",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Wonder what’s #1? Also: the latest discovery news & this/last week in new releases...",
+    "publishedAt": "2026-10-06T18:53:05.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-05T06:16:09.210Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameDiscoverCo",
+        "url": "https://newsletter.gamediscover.co/p/november-2026s-top-new-pc-and-console"
+      },
+      {
+        "name": "GameDiscoverCo",
+        "url": "https://newsletter.gamediscover.co/p/october-2026s-top-new-pc-and-console"
+      },
+      {
+        "name": "GameDiscoverCo",
+        "url": "https://newsletter.gamediscover.co/p/september-2026s-top-new-pc-and-console"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]

@@ -106345,5 +106345,55 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "a2ca5fcdf6fd3de3",
+    "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+    "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+    "source": {
+      "name": "Crunchbase News",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "When venture firm Madrona asked 150 senior executives about their companies’ AI budgets, 74% said they expected to spend more over the next year. Yet 83% said their companies had put fewer than half o",
+    "publishedAt": "2026-11-30T12:00:05.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-05T06:16:08.902Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Crunchbase News",
+        "url": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "953263133aff7a33",
+    "title": "Games made with Unity: November 2026 in review",
+    "url": "https://unity.com/blog/games-made-with-unity-november-2026-releases",
+    "source": {
+      "name": "Unity Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Stay updated with the latest creations from the Unity community. Explore our list of standout games made with Unity in November 2026.",
+    "publishedAt": "2026-11-02T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-05T06:16:11.922Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Unity Blog",
+        "url": "https://unity.com/blog/games-made-with-unity-november-2026-releases"
+      },
+      {
+        "name": "Unity Blog",
+        "url": "https://unity.com/blog/games-made-with-unity-october-2026-releases"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
