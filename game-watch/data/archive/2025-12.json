@@ -1430,5 +1430,28 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "8c27cf8769050d8a",
+    "title": "Every GameSpot Game Of The Year",
+    "url": "https://www.gamespot.com/gallery/every-gamespot-game-of-the-year/2900-653/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "30 Years Of Game of the Year\nThroughout the years, GameSpot has handed the Game of the Year award to a variety of fantastic games, which includes big names like The Legend of Zelda: Ocarina of Time, R",
+    "publishedAt": "2025-12-12T00:39:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-09T09:55:05.258Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/gallery/every-gamespot-game-of-the-year/2900-653/"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
