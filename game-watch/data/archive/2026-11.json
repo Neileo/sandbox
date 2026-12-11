@@ -106395,5 +106395,28 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "389308b46b7fb7c4",
+    "title": "All The Game Awards 2026 Winners Revealed",
+    "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The 2026 Game Awards took place tonight, December 10, live from the Peacock Theater in Los Angeles, and while the show had plenty of game reveals and new trailers, there were awards as well. \nAll of t",
+    "publishedAt": "2026-11-17T16:45:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-11T13:51:57.266Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
