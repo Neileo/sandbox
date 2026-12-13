@@ -38555,5 +38555,4414 @@
       }
     ],
     "originalLanguage": "zh"
+  },
+  {
+    "id": "db35008352e0d055",
+    "title": "Disappearing White Christmas",
+    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/\nComments URL: https://news.ycombinator.com/item?id=50874752\nPoints: 7\n# Comments: 3",
+    "publishedAt": "2026-12-13T10:33:27.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a316c2d7fcce7fac",
+    "title": "Poll: Which Red Steel 2 Box Art Is The Best?",
+    "url": "https://www.nintendolife.com/features/poll-which-red-steel-2-box-art-is-the-best",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Took something perfect and painted it red.\nWe are back, back, back with another edition of Box Art Brawl!\nLast week, it was the DS gem 999: Nine Hours, Nine Persons, Nine Doors in the limelight, and w",
+    "publishedAt": "2026-12-13T10:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/poll-which-red-steel-2-box-art-is-the-best"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "912f2cf91e3efce4",
+    "title": "Ace Music V1 Flash: Local open weight text to song",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://github.com/ACE-Music/ACE-Music-V1-Flash\nComments URL: https://news.ycombinator.com/item?id=50874344\nPoints: 29\n# Comments: 32",
+    "publishedAt": "2026-12-13T09:30:38.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8d113c63fd535b67",
+    "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+    "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html\nComments URL: https://news.ycombinator.com/item?id=50874099\nPoints: 16\n# Comments: 0",
+    "publishedAt": "2026-12-13T08:54:24.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9537a77a2f0689d3",
+    "title": "Koei Tecmo Announces Romance Of The Three Kingdoms XV",
+    "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Celebrating 40 years.\n\nKoei Tecmo's historical sim and grand strategy series Romance of the Three Kingdoms (inspired by the novel and a heavily romanticised version of Chinese history) is currently ce",
+    "publishedAt": "2026-12-13T08:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "415bad80d9f78ebb",
+    "title": "All fish locations in Hollow Knight: Silksong and how to catch them",
+    "url": "https://www.destructoid.com/all-fish-locations-in-hollow-knight-silksong-and-how-to-catch-them/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Spread all over! \nThe post All fish locations in Hollow Knight: Silksong and how to catch them appeared first on Destructoid.",
+    "publishedAt": "2026-12-13T07:14:14.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/all-fish-locations-in-hollow-knight-silksong-and-how-to-catch-them/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "28eb18195a4e2fe6",
+    "title": "Oxford Handbooks",
+    "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "出海/全球化",
+    "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk\nComments URL: https://news.ycombinator.com/item?id=50873458\nPoints: 43\n# Comments: 20",
+    "publishedAt": "2026-12-13T06:54:47.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "819e23a599c9a6d3",
+    "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Samsung Electronics Co. is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions Inc., Yonhap News reported on Sunday, citing unidentified i",
+    "publishedAt": "2026-12-13T06:45:42.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.743Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "efa7883d0d1657f7",
+    "title": "How to get the Lifeblood Lure in Hollow Knight Silksong: Sea of Sorrow",
+    "url": "https://www.destructoid.com/how-to-get-the-lifeblood-lure-in-hollow-knight-silksong-sea-of-sorrow/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Completing the collection. \nThe post How to get the Lifeblood Lure in Hollow Knight Silksong: Sea of Sorrow appeared first on Destructoid.",
+    "publishedAt": "2026-12-13T05:34:54.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-get-the-lifeblood-lure-in-hollow-knight-silksong-sea-of-sorrow/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "15fe50c743be82b5",
+    "title": "Memory safe C and C++, checked at compile time",
+    "url": "https://safe-c-project.github.io/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://safe-c-project.github.io/\nComments URL: https://news.ycombinator.com/item?id=50873078\nPoints: 192\n# Comments: 98",
+    "publishedAt": "2026-12-13T05:21:47.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://safe-c-project.github.io/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "61716e6ac4af2260",
+    "title": "OriDomi – fold the DOM like paper",
+    "url": "https://oridomi.dmotz.net/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://oridomi.dmotz.net/\nComments URL: https://news.ycombinator.com/item?id=50873021\nPoints: 46\n# Comments: 5",
+    "publishedAt": "2026-12-13T05:05:25.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://oridomi.dmotz.net/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d32f62dcdd0748b5",
+    "title": "How AI is helping bosses hack Christmas",
+    "url": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "From sifting emails to managing festive rotas and shopping, senior executives share tips on making the most of tech tools",
+    "publishedAt": "2026-12-13T05:00:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2cfeaed310523e5b",
+    "title": "Reform starts spending its £72mn war chest — on Christmas cards",
+    "url": "https://www.ft.com/content/bd09e4b6-1927-4538-9ed1-687f71405348?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Nigel Farage’s party is fighting falling poll numbers and has become more critical of traditional media",
+    "publishedAt": "2026-12-13T05:00:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/bd09e4b6-1927-4538-9ed1-687f71405348?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d8f7911c6b1c125a",
+    "title": "AI boom drives record rise in computer prices",
+    "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
+    "publishedAt": "2026-12-13T05:00:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "247263433078a7e6",
+    "title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what ",
+    "publishedAt": "2026-12-13T05:00:01.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.743Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bfe4fcbbb346d568",
+    "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+    "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "政策法规",
+    "summary": "Article URL: https://www.mattmontag.com/music/nokia-chippy-soundbank\nComments URL: https://news.ycombinator.com/item?id=50872944\nPoints: 37\n# Comments: 4",
+    "publishedAt": "2026-12-13T04:45:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bcb9c709c69edb73",
+    "title": "RScode: A VSCode Clone in Rust",
+    "url": "https://github.com/rokartur/rscode",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://github.com/rokartur/rscode\nComments URL: https://news.ycombinator.com/item?id=50872936\nPoints: 65\n# Comments: 32",
+    "publishedAt": "2026-12-13T04:45:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/rokartur/rscode"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "75858d3bd02f85dd",
+    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\nComments URL: https://news.ycombinator.com/item?id=50872883\nPoints: 110\n# Comments: 8",
+    "publishedAt": "2026-12-13T04:34:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "625b4eef8d28f76d",
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.\nLink to the question on edge.org (https://www.edge.org/annual-question/what-are-you-opt",
+    "publishedAt": "2026-12-13T04:16:47.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50872798"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6b7d2b230dc3e71a",
+    "title": "An Agreement with André, and What's Next",
+    "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://rubycentral.org/news/an-agreement-and-whats-next/\nComments URL: https://news.ycombinator.com/item?id=50872758\nPoints: 36\n# Comments: 9",
+    "publishedAt": "2026-12-13T04:10:39.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://rubycentral.org/news/an-agreement-and-whats-next/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "5ad04781ecf5d61b",
+    "title": "I Really Want To Like Stage Tour But…",
+    "url": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Stage Tour is just an ok game that lacks the flair of its predecessor or the customization and community support of freeware games like Clone Hero.",
+    "publishedAt": "2026-12-13T04:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "582ae672c861d1bf",
+    "title": "WiseTech’s White Says Plan in Place But He’s Not Retiring Soon",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "WiseTech Global Ltd.’s billionaire founder Richard White said that while there is a succession plan in place, he has no intention of retiring any time soon.",
+    "publishedAt": "2026-12-13T03:48:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.743Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "82ac8e24146bcce4",
+    "title": "SSH-only operating system for the Macintosh SE",
+    "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/\nComments URL: https://news.ycombinator.com/item?id=50872481\nPoints",
+    "publishedAt": "2026-12-13T03:11:46.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2c3e44d585cd42e6",
+    "title": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'",
+    "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Four new locations coming in v2.0 next year.\nThis is where the rubber meets the road for Hotta Studio’s NTE.\nIt obviously had a headstart on both GTA 6 and Ananta, but with the former out now and the ",
+    "publishedAt": "2026-12-13T01:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8e87d38e65922aa9",
+    "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
+    "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Official support page confirms.\nThere was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2 following the initial reveal of the box art, but it seems this is not the case.\nAcc",
+    "publishedAt": "2026-12-13T01:05:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2b9f93649c26cc35",
+    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/\nComments URL: https://news.ycombinator.com/item?id=50",
+    "publishedAt": "2026-12-13T01:03:29.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d306ba676b84e218",
+    "title": "El Niño casts another cloud over south-east Asia’s data centre boom",
+    "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Higher temperatures, erratic rainfall and haze could affect operation and construction projects in the region",
+    "publishedAt": "2026-12-13T01:00:07.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "46b8686589124239",
+    "title": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
+    "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "This is bigger than expected.\nIn hindsight, it doesn’t really feel like Halo: Campaign Evolved had the impact we all expected it to have on the PS5.\nThe remake was good, but it sold tamely, and the fr",
+    "publishedAt": "2026-12-13T00:45:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "15988a42b9f8dcfb",
+    "title": "Installing PWA just became way easier",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/\nComments URL: https://news.ycombinator.com/item?id=50871407\nPoints: 216\n# Commen",
+    "publishedAt": "2026-12-13T00:21:40.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9ff2a8db6e4cb03b",
+    "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Australian Prime Minister Anthony Albanese will seek assurances from top artificial intelligence leaders that they are helping to strengthen online security after a wave of cyberassaults on some of th",
+    "publishedAt": "2026-12-13T00:07:45.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.743Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0cd0601fa26687ba",
+    "title": "Why JRR Tolkien never goes out of date",
+    "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date\nComments URL: https://news.ycombinator.com/item?id=50870982\nPoints: 69\n# Comments: 147",
+    "publishedAt": "2026-12-12T23:24:58.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "ec696392d802cf5e",
+    "title": "The extended Riemann hypothesis",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://math.mit.edu/~drew/erh/\nComments URL: https://news.ycombinator.com/item?id=50870672\nPoints: 385\n# Comments: 215",
+    "publishedAt": "2026-12-12T22:48:46.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://math.mit.edu/~drew/erh/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "db355854b6f2a5ac",
+    "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+    "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+    "source": {
+      "name": "Xbox Wire",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "投融资/并购",
+    "summary": "On this episode of the Official XBOX Podcast, we’re sitting down with the Halo team to talk all things Firefight. With new maps, new experiences, and new challenges, the team is diving in to how it’s ",
+    "publishedAt": "2026-12-12T22:36:14.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.521Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "4c181301515d1a98",
+    "title": "Which stashes should you buy in Path of Exile 2 1.0",
+    "url": "https://www.destructoid.com/which-stashes-should-you-buy-in-path-of-exile-2-1-0/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Don't waste money! \nThe post Which stashes should you buy in Path of Exile 2 1.0 appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T22:12:28.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/which-stashes-should-you-buy-in-path-of-exile-2-1-0/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "98d7f9046c5e9d37",
+    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+    "publishedAt": "2026-12-12T22:10:44.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "02f16fe6bdf67d8e",
+    "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
+    "url": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Like every previous entry in the franchise, Grand Theft Auto 6 has been marketed as a game that is largely about stealing cars, breaking the law, and outrunning the cops. So when I asked my boyfriend ",
+    "publishedAt": "2026-12-12T22:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "821012d7fa98e8d1",
+    "title": "Lady Gaga goes all in on The Witcher with lore-accurate bespoke jewelry at The Game Awards",
+    "url": "https://www.destructoid.com/lady-gaga-bespoke-nilfgaardian-jewelry/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "She ate. \nThe post Lady Gaga goes all in on The Witcher with lore-accurate bespoke jewelry at The Game Awards appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T21:58:42.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/lady-gaga-bespoke-nilfgaardian-jewelry/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3e80f8f72468b186",
+    "title": "I found re-used images in Alzheimer's papers",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/\nComments URL: https://news.ycombinator.com/item?id=50870018\nPoints: 556\n# Comments: 256",
+    "publishedAt": "2026-12-12T21:44:48.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://science.caseyhandmer.com/alzheimers/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "432c58aad003066a",
+    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/\nComments URL: https://news.ycombinator.com/item?id=50869674\nPoints: 129\n# Comments: 5",
+    "publishedAt": "2026-12-12T21:13:04.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "448c1ad557ea839c",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "综合",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "publishedAt": "2026-12-12T20:50:56.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9e8c75e2fe62dc20",
+    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+    "url": "https://github.com/Pauli1Go/a12z-linux",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://github.com/Pauli1Go/a12z-linux\nComments URL: https://news.ycombinator.com/item?id=50869295\nPoints: 119\n# Comments: 18",
+    "publishedAt": "2026-12-12T20:33:39.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/Pauli1Go/a12z-linux"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2f57bf61f3ea7bd0",
+    "title": "Cat Petting Simulator",
+    "url": "https://pet-the-cat.pages.dev/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://pet-the-cat.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50869171\nPoints: 329\n# Comments: 108",
+    "publishedAt": "2026-12-12T20:19:27.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.760Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://pet-the-cat.pages.dev/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6f602d627bf9ceb9",
+    "title": "The Apothecary Diaries Manga 16 Further Shows Maomao’s Adaptability",
+    "url": "https://www.siliconera.com/the-apothecary-diaries-manga-16-further-shows-maomaos-adaptability/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "While Maomao is going through a lot in volume 16 of The Apothecary Diaries manga, she’s also at her best here.",
+    "publishedAt": "2026-12-12T20:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/the-apothecary-diaries-manga-16-further-shows-maomaos-adaptability/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a0968882dcfa6968",
+    "title": "LADWP Offers Interim Bill Pay After ‘Malicious’ Activity Spotted",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-12/ladwp-offers-interim-bill-pay-after-malicious-activity-spotted",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "The Los Angeles Department of Water and Power said Friday it was offering a temporary way for customers to pay bills online, after attempted “malicious” activity was observed on its self-service porta",
+    "publishedAt": "2026-12-12T19:53:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.743Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-12/ladwp-offers-interim-bill-pay-after-malicious-activity-spotted"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6cdfccfe5e211bc7",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
+    "publishedAt": "2026-12-12T19:13:02.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "77c9171d2b928b14",
+    "title": "AI bros are praising fully-generated game made in 12 hours—but all it did was steal from Cyberpunk 2077",
+    "url": "https://www.destructoid.com/ai-slop-game-copies-cyberpunk-2077/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Slop knows no limits. \nThe post AI bros are praising fully-generated game made in 12 hours—but all it did was steal from Cyberpunk 2077 appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T19:08:38.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/ai-slop-game-copies-cyberpunk-2077/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cd4fc047326428db",
+    "title": "The Chaotic Road Trip – Leonida Man: Chapter 2",
+    "url": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "The Leonida Man is back and he's taking a road trip. Join Jason as he makes his way across the state, and causes some chaos on the way.",
+    "publishedAt": "2026-12-12T19:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "44a0c40e96bc8758",
+    "title": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
+    "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Event gets underway on 17th December.\nSony Pictures Animation – the award-winning studio behind KPop Demon Hunters and the Spider-Verse trilogy – has created a new original short to promote Fortnite’s",
+    "publishedAt": "2026-12-12T19:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a51d6a78a2c945e4",
+    "title": "Best players for FC 27 Wingback Workshop Evolution",
+    "url": "https://www.destructoid.com/best-players-for-fc-27-wingback-workshop-evolution/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Should be better! \nThe post Best players for FC 27 Wingback Workshop Evolution appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T18:58:25.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/best-players-for-fc-27-wingback-workshop-evolution/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "66336a19155d1c98",
+    "title": "Riot was reportedly working on a VALORANT extraction shooter, but it may be stuck in development hell",
+    "url": "https://www.destructoid.com/valorant-extraction-shooter/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "There's been no new info on the project for a while. \nThe post Riot was reportedly working on a VALORANT extraction shooter, but it may be stuck in development hell appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T18:24:27.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/valorant-extraction-shooter/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d4d23f8c6f84a4b2",
+    "title": "How to get the Fishing Rod in Hollow Knight: Silksong",
+    "url": "https://www.destructoid.com/how-to-get-the-fishing-rod-in-hollow-knight-silksong/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "New side gig! \nThe post How to get the Fishing Rod in Hollow Knight: Silksong appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T18:09:38.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-get-the-fishing-rod-in-hollow-knight-silksong/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d8100d9f3731ef5c",
+    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "综合",
+    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "publishedAt": "2026-12-12T18:06:17.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1fe72f86fc6bebc3",
+    "title": "Path of Exile 2’s 1.0 release crushes player count records, reaches Steam’s most-played podium",
+    "url": "https://www.destructoid.com/path-of-exile-2-1-0-records/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "It's also free. \nThe post Path of Exile 2’s 1.0 release crushes player count records, reaches Steam’s most-played podium appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T18:05:03.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/path-of-exile-2-1-0-records/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "fc7346e1d133e05a",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+    "publishedAt": "2026-12-12T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a9bb80f03bcf5614",
+    "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+    "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "综合",
+    "summary": "This is what a Switch 2 looks like with a glossy glass protector attached to its screen. | Image: Cameron Faulkner / The Verge\t\n\nA glass screen protector is one of the few essentials that I strongly r",
+    "publishedAt": "2026-12-12T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "4e2b6dae5e889bad",
+    "title": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
+    "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Plus or minus?\nThe final PS Plus Extra and PS Plus Premium update of 2026 is here — and I think most would agree that it's been a strong year for Sony's second-tier subscription.\nIndeed, Extra's been ",
+    "publishedAt": "2026-12-12T17:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2137846223283e07",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "产业动态",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "publishedAt": "2026-12-12T17:27:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "145f5dd3b2f3ae57",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog post published this w",
+    "publishedAt": "2026-12-12T17:24:57.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7fd62c39afadbcc3",
+    "title": "Ledger tells Taproot users to move funds",
+    "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said:\nIf you use Bitcoin Taproot (bc",
+    "publishedAt": "2026-12-12T17:20:14.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3435e4ddd61ed6ce",
+    "title": "The Best PS5 Games Of 2026 According To Metacritic",
+    "url": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "It's the sixth year of the PS5 era, but 2026 was challenging for Sony. Amid global instability and rising component costs, the PS5 became more expensive than ever, but several big games helped the har",
+    "publishedAt": "2026-12-12T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9cec44eeedc54c87",
+    "title": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
+    "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "Teen slasher script seems spot on.\nUntil Dawn 2 has been bubbling under the radar a little bit, but based on this live Alama Drafthouse gameplay demo, it’s going to be an essential PS5 exclusive.\nThe ",
+    "publishedAt": "2026-12-12T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bc7ca37d7f7b3413",
+    "title": "The best apps for tracking your reading and discovering new books",
+    "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+    "publishedAt": "2026-12-12T16:35:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d08685de1b0d5cd1",
+    "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+    "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "综合",
+    "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+    "publishedAt": "2026-12-12T16:12:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "787743dee9b72a4a",
+    "title": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+    "url": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Ahead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there is a decent foundati",
+    "publishedAt": "2026-12-12T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0aae217aea51cdd4",
+    "title": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
+    "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The new GOAT?\n8BitDo’s original Arcade Controller is, in my opinion, the best option for those looking to dip their toes into the world of leverless controllers. It’s wireless, it’s affordable, and it",
+    "publishedAt": "2026-12-12T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b6e8cbc0731cfa19",
+    "title": "Talking Point: What Do You Think We'll See From Xbox In 2027?",
+    "url": "https://www.purexbox.com/features/talking-point-what-do-you-think-well-see-from-xbox-in-2027",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "More console exclusives? A new handheld? Specific new features?\nCan you believe it's almost the end of 2026?! This year has been absolutely insane for Xbox, not only marking the 25th year of the brand",
+    "publishedAt": "2026-12-12T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/features/talking-point-what-do-you-think-well-see-from-xbox-in-2027"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6eeefd6a00e47fa5",
+    "title": "Boys Noize on his tech obsessions and investing in yourself",
+    "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio reco",
+    "publishedAt": "2026-12-12T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "989f769b89f963b8",
+    "title": "All Hidden Bunker Locations In GTA 6",
+    "url": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "The state of Leonida, inspired by Florida in the United States, hides many secrets in Grand Theft Auto 6. Some of these are located in long-forgotten facilities of a bygone era. Others are found in fo",
+    "publishedAt": "2026-12-12T15:00:34.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b7adef8e40f2945d",
+    "title": "Why the SpaceX-Tesla merger fell apart",
+    "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world i",
+    "publishedAt": "2026-12-12T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "ecfba23297960862",
+    "title": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
+    "url": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The world of Grand Theft Auto 6 is filled with dazzling lights, at least in major cities. Go out into the wilderness, and your environment might turn pitch black at night. That said, there’s something",
+    "publishedAt": "2026-12-12T14:59:04.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "abd24fa5158e0765",
+    "title": "All Fences In GTA 6 And What To Sell Them",
+    "url": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "技术趋势",
+    "summary": "Across Leonida, certain NPCs will take whatever illegal goods you have, sell them, and immediately wire the cash from the sale into your BuckMe account. These NPCs are known as fences, and they're amo",
+    "publishedAt": "2026-12-12T14:57:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "798c40df7b435474",
+    "title": "Six Games Are Confirmed For Xbox Game Pass In January 2027 So Far",
+    "url": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Looking into the new year at what's to come.\nWe've made a habit of casting our gaze ahead and sharing with you an early look at what's in store for January 2027's Xbox Game Pass lineup. So far, we kno",
+    "publishedAt": "2026-12-12T14:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/six-games-are-confirmed-for-xbox-game-pass-in-january-2027-so-far"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9196075665eb6dad",
+    "title": "Review: KuloNiku: Bowl Up Gets Us Fully Involved in Cooking and Restaurant Management",
+    "url": "https://www.siliconera.com/review-kuloniku-bowl-up-gets-us-fully-involved-in-cooking-and-restaurant-management/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "KuloNiku: Bowl Up feels like a fresh take on cooking sim and restaurant management games, thanks to its features.",
+    "publishedAt": "2026-12-12T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/review-kuloniku-bowl-up-gets-us-fully-involved-in-cooking-and-restaurant-management/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a9077a1cc86118d1",
+    "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+    "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "The KO-Amp has a ton color coordinated accessories. | Photo: Terrence O’Brien / The Verge\t\n\nThe KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any rig",
+    "publishedAt": "2026-12-12T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2341d87dfde3a8b6",
+    "title": "Recreating Chinese Residential Architecture With Houdini & Unreal Engine 5",
+    "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Learn how Andrea Riccardi approached his ambitious project.",
+    "publishedAt": "2026-12-12T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a9790e58d8bffa80",
+    "title": "Virgin Atlantic latest airline snared in data breach",
+    "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+    "publishedAt": "2026-12-12T13:58:48.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bba210b5ec45f44c",
+    "title": "Play It Now: Who Needs Bloodborne Remastered Now That There’s Bloodborne For Bisexuals",
+    "url": "https://www.gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "I look around the cavernous prison cell with empty doll eyes, and I concede that I probably don't need a mythical 60fps Bloodborne patch anymore. The Prison of Husks demo that's now available ahead of",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "26496b0deefe29f7",
+    "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+    "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The major expansion arrives in 2027.\nBack in September, Bandai Namco announced Digimon Story Time Stranger would be getting a major DLC expansion 'A Hero's Eternal Legacy' in 2027.\nFollowing the initi",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c52ae781e5db0379",
+    "title": "Time to get back into Fortnite",
+    "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Instal",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0b630d994c44095e",
+    "title": "This Local Co-Op Game Challenges You To Draw Platforms In Real-Time",
+    "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Work together to reach the exit in Linebound.",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/this-local-co-op-game-challenges-you-to-draw-platforms-in-real-time/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "18db50bffeee06f9",
+    "title": "Nvidia’s Business Model Faces Major Overhaul",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Bloomberg News Senior Editor for Technology and Strategic Industries Mike Shepard joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss Nvidia’s plans to retain ownership of chips su",
+    "publishedAt": "2026-12-12T12:53:21.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.743Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "211bd6c80a7ea172",
+    "title": "UK Atomic Energy Authority hit by cyber incident",
+    "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack",
+    "publishedAt": "2026-12-12T12:35:23.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "838179c8f8c74a75",
+    "title": "How to get the Saltpillo Tool in Hollow Knight: Silksong Sea of Sorrow",
+    "url": "https://www.destructoid.com/how-to-get-the-saltpillo-tool-in-hollow-knight-silksong-sea-of-sorrow/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Bombastic! \nThe post How to get the Saltpillo Tool in Hollow Knight: Silksong Sea of Sorrow appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T12:19:53.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-get-the-saltpillo-tool-in-hollow-knight-silksong-sea-of-sorrow/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c26019cd7cb6ebca",
+    "title": "Romance of the Three Kingdoms XV announced",
+    "url": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Publisher Koei Tecmo and developer Kou Shibusawa have announced Romance of the Three Kingdoms XV, …",
+    "publishedAt": "2026-12-12T12:00:19.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "209ba86590e7eea9",
+    "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
+    "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Silver Palace! Sunsoft Is Back! Yooka-Laylee!\nThis may be the last week of major PS5 releases on the PS Store, but there’s quite a lot of stuff to look forward to.\nI think undeniably the highlight is ",
+    "publishedAt": "2026-12-12T12:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a9c456a3b56e835a",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the ",
+    "publishedAt": "2026-12-12T12:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "65fcdf6d972ae60f",
+    "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
+    "url": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time …",
+    "publishedAt": "2026-12-12T11:30:11.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bf57d65367b0083f",
+    "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+    "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "数据报告",
+    "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+    "publishedAt": "2026-12-12T11:00:08.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "4629724218b7bd56",
+    "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+    "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
+    "publishedAt": "2026-12-12T11:00:08.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2af0ad2f2a95fc06",
+    "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+    "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "The high correlation overshadows other parts of the investment story",
+    "publishedAt": "2026-12-12T10:30:06.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c358cb5d03c2dd7e",
+    "title": "Talking Point: What Are You Playing This Weekend? (12th December)",
+    "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Rapturous.\nWelcome folks, to another edition of Box Art Br The Weekend!\nGosh, it's been a busy one, huh? The Game Awards happened, and Nintendo scooped up a few prizes, while a whole bunch of announce",
+    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december"
+      },
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/features/talking-point-what-are-you-playing-this-weekend-december-12-13"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b536678c1ecd8ae8",
+    "title": "All Conquerors of Wraeclast challenges and rewards in Path of Exile 2",
+    "url": "https://www.destructoid.com/all-conquerors-of-wraeclast-challenges-and-rewards-in-path-of-exile-2/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Long list of tasks. \nThe post All Conquerors of Wraeclast challenges and rewards in Path of Exile 2 appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T08:34:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/all-conquerors-of-wraeclast-challenges-and-rewards-in-path-of-exile-2/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "60017ccf30620bca",
+    "title": "Injustice 3 Character Roster Revealed",
+    "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Including DLC and rumoured characters.\n\nFollowing a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced Injustice 3 would be coming to Switch 2 and other systems in April ",
+    "publishedAt": "2026-12-12T06:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b2e24750cf801d83",
+    "title": "How to get the Drowned Depths map in Hollow Knight: Silksong Sea of Sorrow",
+    "url": "https://www.destructoid.com/how-to-get-the-drowned-depths-map-in-hollow-knight-silksong-sea-of-sorrow/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Going in deep! \nThe post How to get the Drowned Depths map in Hollow Knight: Silksong Sea of Sorrow appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T06:22:58.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.282Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-get-the-drowned-depths-map-in-hollow-knight-silksong-sea-of-sorrow/"
+      },
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-get-the-scourers-fort-map-in-hollow-knight-silksong-sea-of-sorrow/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bf893ef111222c70",
+    "title": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
+    "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "But the approach is to make it a \"believable myth\" in canon.\nIn case you missed yesterday's big news, BioWare's classic RPG STAR WARS: Knights of the Old Republic is getting a remake for Switch 2 and ",
+    "publishedAt": "2026-12-12T05:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "682d9864374de69d",
+    "title": "How to romance Larynde in Warframe",
+    "url": "https://www.destructoid.com/how-to-romance-larynde-in-warframe/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "No, you're not the only one asking. And yes, you're gonna be happy with the answer.\nThe post How to romance Larynde in Warframe appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T05:27:22.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-romance-larynde-in-warframe/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "18c7770d2892e9cb",
+    "title": "Birkenstock’s anti-fashion pitch comes undone",
+    "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in",
+    "publishedAt": "2026-12-12T05:00:37.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8aa4b3e6939b5cfb",
+    "title": "Stop the Waymo — I want to get off",
+    "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits",
+    "publishedAt": "2026-12-12T05:00:37.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "85ab51e1a310fd0c",
+    "title": "How to tell whether AI is safe",
+    "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
+    "publishedAt": "2026-12-12T05:00:37.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a091d34953256657",
+    "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+    "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety",
+    "publishedAt": "2026-12-12T05:00:27.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "fd4a8853e43b02c6",
+    "title": "Path of Exile 2 1.0 class tier list",
+    "url": "https://www.destructoid.com/path-of-exile-2-1-0-class-tier-list/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "More choices than ever.\nThe post Path of Exile 2 1.0 class tier list appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T04:41:02.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/path-of-exile-2-1-0-class-tier-list/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "08dd848aac54bbd2",
+    "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+    "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Bond's mission gets underway on Switch 2 next March.\nIO Interactive hasn't slowed down since the launch of the excellent 007 First Light, with regular game updates and free content.\nWith this in mind,",
+    "publishedAt": "2026-12-12T04:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3b86adcac369ea8b",
+    "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+    "source": {
+      "name": "PlayStation Blog",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "新品发布",
+    "summary": "Today’s Until Dawn 2 Live showcase at Alamo Drafthouse offered a closer look at the haunting paradise of Akishima Island, with new gameplay, a panel with the cast and more. If you missed the livestrea",
+    "publishedAt": "2026-12-12T04:08:37.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.615Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b131db5b57d615e3",
+    "title": "How to solve the First Block Mystery in Warframe and all clue locations",
+    "url": "https://www.destructoid.com/how-to-solve-the-first-block-mystery-in-warframe-and-all-clue-locations/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Not as elegant as the Lastbloom Lounge, but it's still fun.\nThe post How to solve the First Block Mystery in Warframe and all clue locations appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T03:21:17.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-solve-the-first-block-mystery-in-warframe-and-all-clue-locations/"
+      },
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-solve-the-haulers-debt-mystery-in-warframe-and-all-clue-locations/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2c2bb77b2cc22df0",
+    "title": "Vivid World coming to Switch 2 and Switch on December 24 in Japan and Asia, December 28 in the west",
+    "url": "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Asobism will release party-building roguelike auto-battler Vivid World for Switch 2 and Switch on December …",
+    "publishedAt": "2026-12-12T02:00:52.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "243c0a2e411e5362",
+    "title": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
+    "url": "https://www.pushsquare.com/news/2026/12/injustice-3-roster-all-confirmed-characters-and-rumours",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Every superhero and supervillain so far.\nInjustice 3 is the thrilling “cinematic climax” to Mortal Kombat dev NetherRealm’s DC fighting franchise, promising an “expansive roster of superheroes and sup",
+    "publishedAt": "2026-12-12T02:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/injustice-3-roster-all-confirmed-characters-and-rumours"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "fe897b41c5e9138e",
+    "title": "Best Brysko builds in Warframe",
+    "url": "https://www.destructoid.com/best-brysko-builds-in-warframe/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "If you don't have Blood Gambit up, you're missing a big opportunity.\nThe post Best Brysko builds in Warframe appeared first on Destructoid.",
+    "publishedAt": "2026-12-12T01:56:17.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/best-brysko-builds-in-warframe/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "36c2bbb09df26785",
+    "title": "Amazon Luna’s Latest Releases Discussed",
+    "url": "https://www.gamespot.com/videos/amazon-lunas-latest-releases-discussed/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Gamespot hosts discuss the latest releases and the new musical trailer spotlighting what’s on Amazon Luna.",
+    "publishedAt": "2026-12-12T01:08:08.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/videos/amazon-lunas-latest-releases-discussed/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "360d95b0e178b615",
+    "title": "PS Plus Version of Ratchet & Clank Adding Suprise Gameplay Tweak on PS5, PS4",
+    "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Bolt from the blue.\nInsomniac Games is going the extra mile and more with its upcoming re-release of PS2 Ratchet & Clank, coming to PS5 and PS4 on 15th December via PS Plus Premium.\nAs many of you wil",
+    "publishedAt": "2026-12-12T01:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d1a5b4b293006eff",
+    "title": "Ryanair, Jet2 and Wizz Air suffer data breaches",
+    "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "At least 575,000 customers affected by incidents at three European airlines",
+    "publishedAt": "2026-12-12T00:28:21.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a1a450fb24fc1559",
+    "title": "Zombie Games Are So Back",
+    "url": "https://www.gamespot.com/articles/zombie-games-2027/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "I've said it many times in my writing career: I'll never grow bored of zombie games. Give me a new Left 4 Dead-like or a sprawling post-apocalypse like State of Decay or Days Gone annually, and I'll d",
+    "publishedAt": "2026-12-12T00:24:52.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/zombie-games-2027/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6913132630c2d337",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "publishedAt": "2026-12-12T00:11:21.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2c6bda1b51832363",
+    "title": "Talking Point: What Are You Playing This Weekend? - Issue 662",
+    "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Coin pushers.\nForgive us but it's a short and sweet WAYP this time. Our team's had a very busy week. Help us out in the comments, eh?\nJamie O'Neill\nI'll be karting my way through the Blizzard Bluff an",
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bf81f85f80fb0163",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is a Google-developed w",
+    "publishedAt": "2026-12-11T23:13:05.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.888Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "4f06ba59d7e646f6",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+    "source": {
+      "name": "NVIDIA Developer Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...\nThird-party AI agents have opened a new channel",
+    "publishedAt": "2026-12-11T22:35:56.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.444Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "NVIDIA Developer Blog",
+        "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7a35b762146c94da",
+    "title": "How to get the Compound Key in WoW Forever (and Krol’dok Stronghold quests order)",
+    "url": "https://www.destructoid.com/how-to-get-the-compound-key-in-wow-forever-and-kroldok-stronghold-quests-order/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Get to the boss ASAP, but make sure you can do the dungeon quests first.\nThe post How to get the Compound Key in WoW Forever (and Krol’dok Stronghold quests order) appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T22:26:15.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-get-the-compound-key-in-wow-forever-and-kroldok-stronghold-quests-order/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "172020ca3acd6b81",
+    "title": "How to solve the Scandal at the Lastbloom Mystery in Warframe and all clue locations",
+    "url": "https://www.destructoid.com/how-to-solve-the-scandal-at-the-lastbloom-mystery-in-warframe-and-all-clue-locations/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "\"I'd love to say this was the first time this has happened to me, sweetheart.\"\nThe post How to solve the Scandal at the Lastbloom Mystery in Warframe and all clue locations appeared first on Destructo",
+    "publishedAt": "2026-12-11T22:12:07.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-solve-the-scandal-at-the-lastbloom-mystery-in-warframe-and-all-clue-locations/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "f916711c99413948",
+    "title": "Best Path of Exile 2 1.0 graphics settings for no lag and max FPS",
+    "url": "https://www.destructoid.com/best-path-of-exile-2-1-0-graphics-settings-for-no-lag-and-max-fps/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Smooth as butter. \nThe post Best Path of Exile 2 1.0 graphics settings for no lag and max FPS appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T22:09:46.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/best-path-of-exile-2-1-0-graphics-settings-for-no-lag-and-max-fps/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cdd28ef2c530808d",
+    "title": "Gust Highlights Atelier Karia Base-Building and Decorating",
+    "url": "https://www.siliconera.com/gust-highlights-atelier-karia-base-building-and-decorating/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The latest Atelier Karia screenshots and video clip show base building elements like decorating and Feature Modules we can use.",
+    "publishedAt": "2026-12-11T22:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/gust-highlights-atelier-karia-base-building-and-decorating/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "dcefb39c5f4f191c",
+    "title": "All Chime Bell locations in Hollow Knight: Silksong Sea of Sorrow",
+    "url": "https://www.destructoid.com/all-chime-bell-locations-in-hollow-knight-silksong-sea-of-sorrow/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "One at a time! \nThe post All Chime Bell locations in Hollow Knight: Silksong Sea of Sorrow appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T21:40:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/all-chime-bell-locations-in-hollow-knight-silksong-sea-of-sorrow/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "17f861a084f32ee5",
+    "title": "How To Solve The Strength of The Sea Riddle In Hollow Knight Silksong Sea of Sorrow",
+    "url": "https://www.gamespot.com/articles/how-to-solve-the-strength-of-the-sea-riddle-in-hollow-knight-silksong-sea-of-sorrow/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The start of your Hollow Knight Silksong Sea of Sorrow journey requires a fair amount of island hopping. From your initial exploration of Pharloom Bay, out to sea towards Twin Isles and beyond, each i",
+    "publishedAt": "2026-12-11T21:36:31.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/how-to-solve-the-strength-of-the-sea-riddle-in-hollow-knight-silksong-sea-of-sorrow/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6ebaa926ec7625e7",
+    "title": "Gamespot Breaks Down the Latest Announcements for Warframe and Soulframe",
+    "url": "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "We interview Reb Ford, the Creative Director for Warframe and Soulframe and discuss the latest news about the games.",
+    "publishedAt": "2026-12-11T21:29:22.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "183374c839f57dc0",
+    "title": "Marathon’s Big Symbiosis Update Is A Step Forward, But Bungie’s Still Got Work To Do",
+    "url": "https://www.gamespot.com/articles/marathons-big-symbiosis-update-is-a-step-forward-but-bungies-still-got-work-to-do/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Marathon got off to a rough start when it came out in the spring, but Bungie is doing what it can to improve the game's fortunes. Enter the new Symbiosis update, which looks to broaden Marathon's appe",
+    "publishedAt": "2026-12-11T21:22:50.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/marathons-big-symbiosis-update-is-a-step-forward-but-bungies-still-got-work-to-do/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cba5f9b5402d9a0a",
+    "title": "Cyber security stocks soar as AI fears mount",
+    "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+    "publishedAt": "2026-12-11T21:00:06.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "81c8e428bfcab7e9",
+    "title": "Armed Fantasia Update Includes Cancellation Apology",
+    "url": "https://www.siliconera.com/armed-fantasia-update-includes-cancellation-apology/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "Wild Bunch Productions finally spoke up about the Armed Fantasia cancellation and possible next steps for the Kickstarter game.",
+    "publishedAt": "2026-12-11T21:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/armed-fantasia-update-includes-cancellation-apology/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "eaf0a613de7792be",
+    "title": "Four Xbox-Published Games Have Been Announced To Date For 2027",
+    "url": "https://www.purexbox.com/news/2026/12/four-xbox-published-games-have-been-announced-to-date-for-2027",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Plus a big expansion for January.\nWith The Game Awards 2026 now in the books, we've gone from three to four Xbox-published games for next year as things stand, and we're very excited to get our hands ",
+    "publishedAt": "2026-12-11T21:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/four-xbox-published-games-have-been-announced-to-date-for-2027"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a2eb26cd40fb67a7",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "publishedAt": "2026-12-11T20:57:05.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0e04a3a65488a8ee",
+    "title": "Sorry, Lady Gaga, but this is what games are losing by having characters with famous faces",
+    "url": "https://www.destructoid.com/sorry-lady-gaga-but-this-is-what-games-are-losing-for-having-characters-with-famous-faces/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Joker Face\nThe post Sorry, Lady Gaga, but this is what games are losing by having characters with famous faces appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T20:49:46.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/sorry-lady-gaga-but-this-is-what-games-are-losing-for-having-characters-with-famous-faces/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "44beedae62425aaf",
+    "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
+    "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
+    "source": {
+      "name": "Xbox Wire",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "投融资/并购",
+    "summary": "On December 3, Gallipoli got its biggest update since launch. The Hanna Expedition is free for everyone who owns the game on XBOX Series X|S and PC, and it moves the fighting away from the beaches and",
+    "publishedAt": "2026-12-11T20:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.521Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b6b22290da1ca661",
+    "title": "Amazon Luna – I Just Want to Play a Video Game | Extended Cut",
+    "url": "https://www.gamespot.com/videos/amazon-luna-i-just-want-to-play-a-video-game-extended-cut/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Just use Amazon Luna. You already have it with Prime. Play from a rotating library of games, from big-name franchises to fun party titles. Use your favorite controller or even your phone. No downloads",
+    "publishedAt": "2026-12-11T20:21:12.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.329Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/videos/amazon-luna-i-just-want-to-play-a-video-game-extended-cut/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d5dd849803e0e4eb",
+    "title": "Lost Order Finally Launches in 2027",
+    "url": "https://www.siliconera.com/lost-order-finally-launches-in-2027/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Cygame's Lost Order finally reappeared at The Game Awards 2026 and we'll apparently finally see it in 2027.",
+    "publishedAt": "2026-12-11T20:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/lost-order-finally-launches-in-2027/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "192ea4638968a3b7",
+    "title": "How to fix Path of Exile 2 1.0 crashing and disconnecting on launch",
+    "url": "https://www.destructoid.com/how-to-fix-path-of-exile-2-1-0-crashing-and-disconnecting-on-launch/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Not the first time! \nThe post How to fix Path of Exile 2 1.0 crashing and disconnecting on launch appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T19:53:15.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/how-to-fix-path-of-exile-2-1-0-crashing-and-disconnecting-on-launch/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "ab2140128dc8160a",
+    "title": "Surveying which Steam games players gift, and why!",
+    "url": "https://newsletter.gamediscover.co/p/surveying-which-steam-games-players",
+    "source": {
+      "name": "GameDiscoverCo",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Nobody did this before, right? Also: lots of news & this week in Steam debuts",
+    "publishedAt": "2026-12-11T19:50:51.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.532Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameDiscoverCo",
+        "url": "https://newsletter.gamediscover.co/p/surveying-which-steam-games-players"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "674d2e53a6bfe4a6",
+    "title": "Best New Game Reveals From The Game Awards 2026",
+    "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "BioShock Memento Mori, Injustice 3, Ace Attorney: Next Chapter, It Takes Another Two, and so much more.",
+    "publishedAt": "2026-12-11T19:40:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/best-new-game-reveals-from-the-game-awards-2026/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "f84b19b6826b3bd3",
+    "title": "Quickest way to complete Rivals Across Europe objective in FC 27",
+    "url": "https://www.destructoid.com/quickest-way-to-complete-rivals-across-europe-objective-in-fc-27/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Continental Rivalries! \nThe post Quickest way to complete Rivals Across Europe objective in FC 27 appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T19:31:15.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/quickest-way-to-complete-rivals-across-europe-objective-in-fc-27/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "44a9ba2c5eded45b",
+    "title": "Resident Evil Fragments Is an Anthology Anime from Different Studios and Directors",
+    "url": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "MAPPA among those involved.\nA theme at The Game Awards overnight was anthologies.\nYou may have seen the announcement of Netflix’s new Cyberpunk: Night City Stories series, coming in 2027 – but Residen",
+    "publishedAt": "2026-12-11T19:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9b15e5b94aad6a11",
+    "title": "Stranger Than Heaven Spotlight Will Be Online and at Alamo Drafthouse",
+    "url": "https://www.siliconera.com/stranger-than-heaven-spotlight-will-be-online-and-at-alamo-drafthouse/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The next Stranger than Heaven Spotlight stream will appear on YouTube and be at some Alamo Drafthouse theaters in the US.",
+    "publishedAt": "2026-12-11T19:10:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/stranger-than-heaven-spotlight-will-be-online-and-at-alamo-drafthouse/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c530ccf1893932c2",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.841Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "899041f40761b830",
+    "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+    "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+    "source": {
+      "name": "Crunchbase News",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ sp",
+    "publishedAt": "2026-12-11T18:58:13.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:18.862Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Crunchbase News",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "91d6b0f7a8d30dc5",
+    "title": "I’m so glad The Game Awards’ Soul teaser was a genius game and not some asinine AI slop",
+    "url": "https://www.destructoid.com/im-so-glad-the-game-awards-soul-teaser-was-a-genius-game-and-not-some-asinine-ai-slop/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Judas looks incredible, and I'm already wanting more.\nThe post I’m so glad The Game Awards’ Soul teaser was a genius game and not some asinine AI slop appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T18:52:52.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/im-so-glad-the-game-awards-soul-teaser-was-a-genius-game-and-not-some-asinine-ai-slop/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1b65a78089b3c6db",
+    "title": "Best players for FC 27 Tight-Space Terror Evolution",
+    "url": "https://www.destructoid.com/best-players-for-fc-27-tight-space-terror-evolution/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Through the middle! \nThe post Best players for FC 27 Tight-Space Terror Evolution appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T18:46:34.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/best-players-for-fc-27-tight-space-terror-evolution/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7cfc5b5c51c0087e",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "publishedAt": "2026-12-11T18:35:40.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2113e6c1ec77b972",
+    "title": "Poll: What Was the Best PS5 Announcement at The Game Awards 2026?",
+    "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Make Geoff proud.\nNow that the dust's just about settled on Geoff Keighly's annual celebration of gaming (and expensive advertising), it's time to sit down and ponder the absolute best parts of The Ga",
+    "publishedAt": "2026-12-11T18:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e582feeee840c9f9",
+    "title": "TMNT Shine Under Asphalt’s Spotlight",
+    "url": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/",
+    "source": {
+      "name": "Xbox Wire",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "投融资/并购",
+    "summary": "Why one slice is never enough Teenage Mutant Ninja Turtles are about to hit the Asphalt next season, as a brand-new collaboration arrives to Asphalt Legends. We’re rolling out the red carpet for the T",
+    "publishedAt": "2026-12-11T18:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.521Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cb936f02984e0566",
+    "title": "You're Missing Money: Non-Paying Players Can Still Be a Revenue Stream",
+    "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "产业动态",
+    "summary": "For years, in-game ads meant interruption. Done right, they turn your non-paying players into a new revenue stream, and players actually enjoy the experience.",
+    "publishedAt": "2026-12-11T18:10:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/you-re-missing-money-non-paying-players-can-still-be-a-revenue-stream/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "334c4b2aaa0177d4",
+    "title": "Space is becoming the next battlefield",
+    "url": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Cold war treaties need updating for the new orbital arms race",
+    "publishedAt": "2026-12-11T18:08:41.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "00030804ae0ad940",
+    "title": "FFVII Revelation PC Specs Show 60fps at 4K Is Possible",
+    "url": "https://www.siliconera.com/ffvii-revelation-pc-specs-show-60fps-at-4k-is-possible/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The FFVII Revelation PC specs are in and mean we can run it at 30fps in 1080p or 60fps at 4K.",
+    "publishedAt": "2026-12-11T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/ffvii-revelation-pc-specs-show-60fps-at-4k-is-possible/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "99611363b80ec77e",
+    "title": "Impressions: Pokémon Pokopia's Dazzling Decorations Has Turned Me Into A Diva",
+    "url": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Foretress to impress.\nYou know you're too deep into Pokopia's Dazzling Decorations when you're stressing about what colour top hat to give Hitmonchan, or whether to put a ribbon on Turtwig's head or t",
+    "publishedAt": "2026-12-11T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7b2b02c07ce57404",
+    "title": "The Fan Reaction to Tales of the Abyss Reprise Has Been Absolutely Brutal",
+    "url": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Out of Luke.\nAs noted in my coverage of last night's reveal, Tales of the Abyss is one of the most respected instalments in Bandai Namco's RPG series — especially amongst hardcore fans.\nThe announceme",
+    "publishedAt": "2026-12-11T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "03de1b55561c2121",
+    "title": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
+    "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
+    "source": {
+      "name": "Xbox Wire",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "投融资/并购",
+    "summary": "Over the years, the Super Animal Royale community has constantly surprised us with how it somehow balances wholesome friendliness with crazy levels of competitive skill. It’s been an ongoing design ch",
+    "publishedAt": "2026-12-11T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.521Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b8df24e84d1b2c22",
+    "title": "Sea of Sorrow map vendor location in Hollow Knight: Silksong",
+    "url": "https://www.destructoid.com/sea-of-sorrow-map-vendor-location-in-hollow-knight-silksong/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Don't move blindly! \nThe post Sea of Sorrow map vendor location in Hollow Knight: Silksong appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T17:59:34.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/sea-of-sorrow-map-vendor-location-in-hollow-knight-silksong/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "275f890031b60c84",
+    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+    "publishedAt": "2026-12-11T17:45:13.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6c8d347429f9b0df",
+    "title": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
+    "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "Caught in the crossfire.\nIn a way, I find Crossfire a bit of an enigma.\nThe cinematic single player shooter rarely seems to get much coverage outside of Geoff Keighley events, and yet I feel like it a",
+    "publishedAt": "2026-12-11T17:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "39ec4ea8698635f2",
+    "title": "Lady Gaga and Ragnar being in The Witcher is great, actually",
+    "url": "https://www.destructoid.com/lady-gaga-and-ragnar-being-in-the-witcher-is-great-actually/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "And quite predictable, too. \nThe post Lady Gaga and Ragnar being in The Witcher is great, actually appeared first on Destructoid.",
+    "publishedAt": "2026-12-11T17:20:30.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.283Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/lady-gaga-and-ragnar-being-in-the-witcher-is-great-actually/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b4f1c963df0796b8",
+    "title": "Star Wars: KOTOR Remake Dev Explains Why Xbox Game Pass Mention Was Removed",
+    "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "\"There are lots of people that interact with the assets that get uploaded\".\nYesterday, there was all kinds of buzz about a trailer that had leaked on the Xbox Store for the Star Wars: Knights of the O",
+    "publishedAt": "2026-12-11T17:12:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "4d3d8dccbbf6aee3",
+    "title": "Share of the Week: Grand Theft Auto VI",
+    "url": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
+    "source": {
+      "name": "PlayStation Blog",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "新品发布",
+    "summary": "Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: SheikhSadi80 shared Lucia and Jason ",
+    "publishedAt": "2026-12-11T17:00:32.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.615Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e8671f6097a7ab22",
+    "title": "Can Kirby and the World Beyond’s Open World Work?",
+    "url": "https://www.siliconera.com/can-kirby-and-the-world-beyonds-open-world-work/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Kirby and the World Beyond throws the pink puffball into a vast open world, but is it a good fit for the character?",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/can-kirby-and-the-world-beyonds-open-world-work/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "f15fb351515c4eb8",
+    "title": "The Simpsons: Hit & Run Remaster Schedules Next Info Drop for April",
+    "url": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Learn more on World Simpsons Day.\nActivision has announced that the next time you'll hear more about The Simpsons: Hit & Run remaster will be on World Simpsons Day, 19th April 2027.\nA line in the game",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/the-simpsons-hit-and-run-remaster-schedules-next-info-drop-for-april"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "30515cb0c76d8939",
+    "title": "Inside ARK: Survival Ascended’s 2026 and Beyond",
+    "url": "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond/",
+    "source": {
+      "name": "Xbox Wire",
+      "region": "en",
+      "type": "official"
+    },
+    "category": "投融资/并购",
+    "summary": "The end of the year always makes me curious about the stories you take away from ARK. Maybe it’s the rare tame you finally brought home, a voyage that went spectacularly off course, or the night your ",
+    "publishedAt": "2026-12-11T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.521Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "33b07fd23f7b53bb",
+    "title": "First Hollow Knight: Silksong DLC Sea of Sorrow Out Now on PS5",
+    "url": "https://www.pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Free download for all players.\nTeam Cherry has provided reason to return to Hollow Knight: Silksong today, as the Metroidvania game has received its first expansion for free. It's called Sea of Sorrow",
+    "publishedAt": "2026-12-11T16:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b827c50a7456b365",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "publishedAt": "2026-12-11T16:10:27.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3ba506ed22e3b9ba",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
+    "publishedAt": "2026-12-11T16:05:06.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6d9007caeeaec802",
+    "title": "Mega Man: Dual Override Release Date Coming in Anniversary Special Stream",
+    "url": "https://www.siliconera.com/mega-man-dual-override-release-date-coming-in-anniversary-special-stream/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "We'll find out the Mega Man: Dual Override release date and perhaps learn more about new games in a Mega Man Anniversary Special.",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/mega-man-dual-override-release-date-coming-in-anniversary-special-stream/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "aa1587a55599299f",
+    "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
+    "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "技术趋势",
+    "summary": "Girls just wanna have fun, but not like this.\nBarbie Rewind is complicated, and it made me feel complicated.\nThe collection of 17 Barbie games is aimed at a demographic of women who often don't get ca",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0d8064ebad91d59c",
+    "title": "Sony Still Takes Two Game Awards in Softer Year for PS5 First-Party",
+    "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Rockstar thanks PlayStation for partnership on GTA 6.\nWhile we can all agree it was a softer 2026 for Sony’s first-party, the platform holder didn’t go home empty handed from The Game Awards.\nThe plat",
+    "publishedAt": "2026-12-11T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e35f5455754c4721",
+    "title": "Jensen Huang had another bad day in Congress",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "数据报告",
+    "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+    "publishedAt": "2026-12-11T15:59:27.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.698Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "244325a10b5f87ee",
+    "title": "Tutorial: Animation In Blender For Complete Beginners",
+    "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.",
+    "publishedAt": "2026-12-11T15:32:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "432c78385bbbdd7d",
+    "title": "Social media platforms should pay for polluting childhood",
+    "url": "https://www.ft.com/content/aedaf384-124c-4232-a5ea-b8a8fbe7f016",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Britain can learn from Australia, one year on from the ban on accounts for the under-16s",
+    "publishedAt": "2026-12-11T15:31:44.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/aedaf384-124c-4232-a5ea-b8a8fbe7f016"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8d279c32e0c3a0e6",
+    "title": "‘High-value’ Hargreaves Lansdown customers at risk of scams",
+    "url": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Warnings follow this week’s cyber attack on investment platform",
+    "publishedAt": "2026-12-11T15:31:30.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "550796e493aa5adb",
+    "title": "Harley Quinn Is a Pre-Order Bonus for Injustice 3 on PS5",
+    "url": "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Clown business.\nSupervillain Harley Quinn will be available as a pre-order bonus for the upcoming Injustice 3, launching on 27th April for the PS5.\nThose who put down their money early for the fighter",
+    "publishedAt": "2026-12-11T15:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "318230f8ffe3cc4d",
+    "title": "Microsoft CFO Delivers Statement On The Future Of Xbox At Annual Shareholders Meeting",
+    "url": "https://www.purexbox.com/news/2026/12/microsoft-cfo-delivers-statement-on-the-future-of-xbox-at-annual-shareholders-meeting",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "CEO Satya Nadella chimes in as well.\nMicrosoft has just recently held its annual shareholders meeting for 2026 (specifically back on Tuesday, December 8th), and Xbox got a few mentions as part of a pr",
+    "publishedAt": "2026-12-11T15:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/microsoft-cfo-delivers-statement-on-the-future-of-xbox-at-annual-shareholders-meeting"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "171c5af72942e829",
+    "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
+    "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "综合",
+    "summary": "More than a dozen tech titans including Meta and Google are likely to be hit with the levy",
+    "publishedAt": "2026-12-11T15:15:22.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.249Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "815314ad042b986e",
+    "title": "4.8 Honkai: Star Rail Release Date Set and Characters for 5.0 Teased",
+    "url": "https://www.siliconera.com/4-8-honkai-star-rail-release-date-set-and-characters-for-5-0-teased/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The 4.8 Honkai: Star Rail release date and Zenless Zone Zero crossover is set and we got a teaser for characters coming in 5.0.",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/4-8-honkai-star-rail-release-date-set-and-characters-for-5-0-teased/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0f2c5aee93f46331",
+    "title": "Detective RPG Silver Palace Can Be Pre-Loaded Now on PS5, Launches Next Week",
+    "url": "https://www.pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "New trailer from The Game Awards.\nElementa’s uber-promising detective RPG Silver Palace can be pre-loaded in full on PS5 now, ahead of its release on 14th December.\nThe game weighs in at just under 65",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cbea32a7526c2b4b",
+    "title": "Destiny Meets ARC Raiders in Atomic Heart: The Cube, a PS5 Online RPG",
+    "url": "https://www.pushsquare.com/news/2026/12/destiny-meets-arc-raiders-in-atomic-heart-the-cube-a-ps5-online-rpg",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Now confirmed for PS5.\nAtomic Heart did well enough for team Mundfish to expand it into an entire franchise, with a sequel on the way and now the shared-world RPG Atomic Heart: The Cube. It had been u",
+    "publishedAt": "2026-12-11T14:30:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/destiny-meets-arc-raiders-in-atomic-heart-the-cube-a-ps5-online-rpg"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9deb72ba93daa6a3",
+    "title": "How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
+    "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Anton Komarov explained how he shaped RAF Pilot's life preserver and parachute with cloth pressure in Marvelous Designer and blended intact and worn canvas in Unreal Engine.",
+    "publishedAt": "2026-12-11T14:17:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1bfd0040d534c24a",
+    "title": "Gallery: The Golden Idol Saga Deluxe Physical Is Irresistable For Detective Fans",
+    "url": "https://www.nintendolife.com/news/2026/12/gallery-the-golden-idol-saga-deluxe-physical-is-irresistable-for-detective-fans",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Jot this one down.\nIf you're a fan of detective games, then chances are you've played – or at least heard of – Case of the Golden Idol and Rise of the Golden Idol.\nDeveloped by Color Gray Games, both ",
+    "publishedAt": "2026-12-11T14:15:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.628Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/gallery-the-golden-idol-saga-deluxe-physical-is-irresistable-for-detective-fans"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "89de958a7acdabae",
+    "title": "Recreating a Painterly Arcane Environment in Unreal Engine",
+    "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Juyeon Lee explained how hand-painted diffuse maps helped capture Arcane’s painterly look and how the sun’s angle moves the scene from daylight to sunset, down to when the tram’s lights come on.",
+    "publishedAt": "2026-12-11T14:13:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "81e0ca9e53b2a1e1",
+    "title": "I Appreciate How Xenoblade Chronicles 3 Connects Shimmer to Heroes’ Vault",
+    "url": "https://www.siliconera.com/i-appreciate-how-xenoblade-chronicles-3-connects-shimmer-to-heroes-vault/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Shimmer and Heroes’ Vault are great additions to Xenoblade Chronicles 3 Switch 2 and I love how they're connected.",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.347Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/i-appreciate-how-xenoblade-chronicles-3-connects-shimmer-to-heroes-vault/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a7b0f62c6be2650d",
+    "title": "God of War Laufey Is Pushing PS5 Hard in 6 Magical New Screenshots",
+    "url": "https://www.pushsquare.com/news/2026/12/god-of-war-laufey-is-pushing-ps5-hard-in-6-magical-new-screenshots",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Faye to go.\nSanta Monica Studio pulled back the curtain a little more on God of War Laufey at The Game Awards, revealing more about heroine Faye’s abilities and the foes she will face in the Everywhen",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/god-of-war-laufey-is-pushing-ps5-hard-in-6-magical-new-screenshots"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9b991acf034e6c1d",
+    "title": "Dying Light 2 Has Just Received Its Biggest Xbox Reduction Of All Time",
+    "url": "https://www.purexbox.com/news/2026/12/dying-light-2-has-just-received-its-biggest-xbox-reduction-of-all-time",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "A whopping 90% off the Reloaded Edition.\nIt's not that often we highlight single game discounts here at Pure Xbox, but when it's for a game as notable as this, with a discount that's a whopping 90% of",
+    "publishedAt": "2026-12-11T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/dying-light-2-has-just-received-its-biggest-xbox-reduction-of-all-time"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "04bd856d95d13f6f",
+    "title": "Ultimate Stylized Shader & LookDev Toolkit For Blender",
+    "url": "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/",
+    "source": {
+      "name": "80.lv",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Create unique anime, toon, comic, manga, and painterly styles with MANI NPR.",
+    "publishedAt": "2026-12-11T13:52:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:19.721Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "80.lv",
+        "url": "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0d6fe3e54ead0903",
+    "title": "Wuthering Waves version 4.0 update ‘Embers of the Everbright’ launches December 22",
+    "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Kuro Games will release the version 4.0 update for free-to-play open-world action RPG Wuthering Waves, …",
+    "publishedAt": "2026-12-11T12:45:40.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "fddd36f5eb3c86c3",
+    "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
+    "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will …",
+    "publishedAt": "2026-12-11T12:30:13.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "37a186dfe9448019",
+    "title": "Star Wars: KOTOR Remake Gets Re-Revealed, But Xbox Game Pass Leak Was 'A Mistake'",
+    "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-but-xbox-game-pass-leak-was-a-mistake",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Rebuilt from the ground-up.\nWoah, what a huge treat this is for Star Wars fans on Xbox!\nIt's been revealed today that the long-awaited Star Wars: Knights of the Old Republic Remake is coming to Xbox S",
+    "publishedAt": "2026-12-11T04:48:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.779Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-gets-re-revealed-but-xbox-game-pass-leak-was-a-mistake"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "68ea9b9e47b023c3",
+    "title": "Wandering Sword for PS5, Xbox Series, Switch 2, and Switch delayed to March 18, 2027",
+    "url": "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Publishers Clouded Leopard Entertainment and Spiral Up Games, and developer The Swordman Studio will have …",
+    "publishedAt": "2026-12-11T04:30:03.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/wandering-sword-for-ps5-xbox-series-switch-2-and-switch-delayed-to-march-18-2027"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2c244e8047ebc838",
+    "title": "Poll: How Would You Rate The Game Awards 2026?",
+    "url": "https://www.pushsquare.com/features/poll-how-would-you-rate-the-game-awards-2026",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Have your say on Keighley's ceremony.\nAnother year, another annual instalment of The Game Awards is done. We celebrate the games of the past 12 months, but really, we're there for the big reveals. The",
+    "publishedAt": "2026-12-11T04:14:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.659Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/features/poll-how-would-you-rate-the-game-awards-2026"
+      },
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/features/poll-how-would-you-grade-the-game-awards-2026"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8d25f2fa3ec38ca2",
+    "title": "Forza Horizon 6 expansion ‘Racers Paradise’ announced",
+    "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Publisher Xbox Game Studios and developer Playground Games have announced Forza Horizon 6 expansion “Racers …",
+    "publishedAt": "2026-12-11T04:00:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "77d4af84e508aee9",
+    "title": "CINDER CITY closed beta test set for March 2027",
+    "url": "https://www.gematsu.com/2026/12/cinder-city-closed-beta-test-set-for-march-2027",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Publisher NCSOFT and developer BigFire Games will host a closed beta test for “massively multiplayer …",
+    "publishedAt": "2026-12-11T03:29:06.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:20.463Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/cinder-city-closed-beta-test-set-for-march-2027"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "54e31a13b50c8c28",
+    "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+    "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+    "source": {
+      "name": "Unity Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Four AI-agent workflows to automate 3D data preparation with Unity Asset Transformer, Asset Manager, and Pipeline Automation. No specialist required.",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.875Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Unity Blog",
+        "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e81222d1930030d5",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-13T11:53:22.841Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
