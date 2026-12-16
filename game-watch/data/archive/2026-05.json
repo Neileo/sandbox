@@ -2484,5 +2484,28 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "ce943383d65893df",
+    "title": "Finance workflows with ChatGPT Work",
+    "url": "https://openai.com/academy/how-finance-teams-use-codex",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Learn practical ChatGPT Work workflows for reporting, variance analysis, forecasts, monthly reviews, and decision-ready finance deliverables.",
+    "publishedAt": "2026-05-12T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-16T11:07:49.883Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/academy/how-finance-teams-use-codex"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
