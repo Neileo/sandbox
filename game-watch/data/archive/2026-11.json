@@ -106418,5 +106418,55 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "10d2162787d225eb",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": {
+      "name": "Hugging Face Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "",
+    "publishedAt": "2026-11-30T22:15:02.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-19T04:00:37.333Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8dc667e9d137223d",
+    "title": "November 2026’s top new PC & console games, revealed...",
+    "url": "https://newsletter.gamediscover.co/p/november-2026s-top-new-pc-and-console",
+    "source": {
+      "name": "GameDiscoverCo",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Wonder what’s #1? Also: the latest discovery news & this/last week in new releases...",
+    "publishedAt": "2026-11-06T20:13:13.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-19T04:00:32.985Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameDiscoverCo",
+        "url": "https://newsletter.gamediscover.co/p/november-2026s-top-new-pc-and-console"
+      },
+      {
+        "name": "GameDiscoverCo",
+        "url": "https://newsletter.gamediscover.co/p/october-2026s-top-new-pc-and-console"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]

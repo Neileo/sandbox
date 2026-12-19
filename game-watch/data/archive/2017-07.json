@@ -117,5 +117,28 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "9ab874ca894491c8",
+    "title": "Proximal Policy Optimization",
+    "url": "https://openai.com/index/openai-baselines-ppo",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "We’re releasing a new class of reinforcement learning algorithms, Proximal Policy Optimization (PPO), which perform comparably or better than state-of-the-art approaches while being much simpler to im",
+    "publishedAt": "2017-07-20T07:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-19T04:00:37.324Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/openai-baselines-ppo"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]

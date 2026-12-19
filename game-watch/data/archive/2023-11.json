@@ -255,5 +255,32 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "dec620cb7225d243",
+    "title": "Introducing dots",
+    "url": "https://openai.com/index/introducing-dots",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.",
+    "publishedAt": "2023-11-06T08:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-19T04:00:37.320Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-dots"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-gpts"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
