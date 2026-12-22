@@ -926,5 +926,32 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "cf4ec1d6c75215f1",
+    "title": "Introducing Edu for Countries",
+    "url": "https://openai.com/index/edu-for-countries",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Edu for Countries is a new OpenAI initiative helping governments use AI to modernize education systems and build future-ready workforces.",
+    "publishedAt": "2025-05-07T03:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-22T05:42:41.143Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/edu-for-countries"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/global-affairs/openai-for-countries"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]

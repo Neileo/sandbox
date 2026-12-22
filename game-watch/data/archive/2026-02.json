@@ -1202,5 +1202,32 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "9935b53850acd722",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": {
+      "name": "OpenAI Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "publishedAt": "2026-02-05T06:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-22T05:42:41.141Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/voyager"
+      },
+      {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-openai-frontier"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
