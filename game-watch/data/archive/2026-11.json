@@ -106468,5 +106468,28 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "a0967f5f8986798c",
+    "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
+    "source": {
+      "name": "NVIDIA Developer Blog",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "This month’s NVIDIA game development updates help teams bring new graphics, animation, and local AI capabilities into their engines while balancing image...\nThis month’s NVIDIA game development update",
+    "publishedAt": "2026-11-24T17:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-26T04:46:05.336Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "NVIDIA Developer Blog",
+        "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
