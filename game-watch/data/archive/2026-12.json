@@ -86725,5 +86725,2217 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "5889197192ad884a",
+    "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "South Korea’s Yonsei University said it asked Seoul police to investigate a data breach that exposed national ID and bank account numbers, and military service records.",
+    "publishedAt": "2026-12-27T03:32:46.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.458Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b634ffada794a718",
+    "title": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
+    "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Speeding away.\nSonic the Hedgehog 4 arrives in cinemas next March, and if you're planning on catching up on the previous movies before this, you might want to read on.\nAccording to a story on Polygon,",
+    "publishedAt": "2026-12-27T03:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "913fc6827e76156d",
+    "title": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with one company losing several million yuan, Caixin reported Saturday, citing ind",
+    "publishedAt": "2026-12-27T02:53:41.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.458Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9617c12b55cd2c95",
+    "title": "Ask HN: How Would AI Smell?",
+    "url": "https://news.ycombinator.com/item?id=51069669",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?\nWould a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?\nCo",
+    "publishedAt": "2026-12-27T02:48:26.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51069669"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "85eaf402bc61b069",
+    "title": "Show HN: An ESP32 Car Gauge",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://github.com/zhengnanli/round-gauge\nComments URL: https://news.ycombinator.com/item?id=51069573\nPoints: 23\n# Comments: 7",
+    "publishedAt": "2026-12-27T02:35:48.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/zhengnanli/round-gauge"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9c8ac18cf14a7fc1",
+    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+    "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "政策法规",
+    "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\nComments URL: https://news.ycombinator.com/item?id=51069516\nPoints: 25\n# Comments: 4",
+    "publishedAt": "2026-12-27T02:28:47.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "545998559991b65c",
+    "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+    "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "技术趋势",
+    "summary": "Article URL: https://github.com/Pinchloaf/compute-on-demand-mainnet\nComments URL: https://news.ycombinator.com/item?id=51069464\nPoints: 7\n# Comments: 3",
+    "publishedAt": "2026-12-27T02:19:58.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a6516f93cee02e3d",
+    "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artific",
+    "publishedAt": "2026-12-27T02:16:55.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.458Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7e98602cf6ce2544",
+    "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, on sustained demand for artificial ",
+    "publishedAt": "2026-12-27T02:08:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.458Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "924896c3c41cea3b",
+    "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+    "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+    "publishedAt": "2026-12-27T02:00:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.223Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9b17e327ec964d60",
+    "title": "《碧蓝航线》2026港区冬日快闪圆满收官 线上精彩活动喜迎新年！",
+    "url": "https://www.gameres.com/901204039.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "《碧蓝航线》2026港区冬日快闪上海、广州站先后举办并收官，同步上线年末两弹版本活动，推出新角色、限定换装及宿舍更新等内容，线上线下联动喜迎新年。",
+    "publishedAt": "2026-12-27T02:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204039.html"
+      },
+      {
+        "name": "机核",
+        "url": "https://www.gcores.com/articles/224049"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "61f9b9854a8b4514",
+    "title": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\"",
+    "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "So, Dual Override and...?\n\nThe Mega Man series is gearing up for its 40th anniversary in 2027, and as part of the celebrations, Capcom is releasing the brand-new entry Mega Man: Dual Override.\nRead th",
+    "publishedAt": "2026-12-27T02:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "acf644a092fc3d87",
+    "title": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+    "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "One crossover to rule them all.\nFollowing the release of the first trailer for The Lord of The Rings: The Hunt for Gollum recently, Epic's popular free-to-play battle royale Fortnite has now announced",
+    "publishedAt": "2026-12-27T01:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "03655819abd47b5f",
+    "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/\nComments URL: https://news.ycombinator.com/item?id=51068653\nPoints: 76\n# Comments: 42",
+    "publishedAt": "2026-12-27T00:26:40.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "75a9be578335d940",
+    "title": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
+    "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Happy Holidays from Nintendo Land.\nThe Nintendo Music app has received regular updates in 2026, and this week to celebrate the festive period, the Nintendo Land soundtrack has been added.\nIf you’re no",
+    "publishedAt": "2026-12-27T00:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "056f5ef6260928d8",
+    "title": "The Art of the Holzhausen",
+    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\nComments URL: https://news.ycombinator.com/item?id=51068052\nPoints: 43\n# Comments: 10",
+    "publishedAt": "2026-12-26T23:19:56.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9b6dee041cc664b7",
+    "title": "My Favorite Gaming Adventure Of The Year Is One You’ll Never Experience",
+    "url": "https://www.gamespot.com/articles/my-favorite-gaming-adventure-of-the-year-is-one-youll-never-experience/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "This story is part of GameSpot’s Best Of 2026 celebration, in which we look back on our favorite games, moments, characters, and more.\nEveryone will have a different experience with Big Walk. Despite ",
+    "publishedAt": "2026-12-26T23:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.337Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/my-favorite-gaming-adventure-of-the-year-is-one-youll-never-experience/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "688adc098e3025f9",
+    "title": "Reflections on Gandhi (1949)",
+    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\nComments URL: https://news.ycombinator.com/item?id=51067022\nPoints: 48\n# Commen",
+    "publishedAt": "2026-12-26T21:38:21.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0f9f14b037ed8a61",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+    "publishedAt": "2026-12-26T21:30:32.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.375Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7a96a868f270f03c",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\nComments URL: https://news.ycombinator.com/item?id=51066798\nPoints: 138\n# Comment",
+    "publishedAt": "2026-12-26T21:18:28.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "131fe978206c956e",
+    "title": "It’s a tough time for influencers",
+    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "publishedAt": "2026-12-26T20:56:38.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.375Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e215725bd8437c82",
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "url": "https://ukpirateradio.co.uk/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://ukpirateradio.co.uk/\nComments URL: https://news.ycombinator.com/item?id=51066416\nPoints: 151\n# Comments: 42",
+    "publishedAt": "2026-12-26T20:44:20.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://ukpirateradio.co.uk/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "907665d1f7f4c296",
+    "title": "All Escape from Tarkov Season 2 TerraGroup Documentation locations",
+    "url": "https://www.destructoid.com/all-escape-from-tarkov-season-2-terragroup-documentation-locations/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "That's one hell of a grind! \nThe post All Escape from Tarkov Season 2 TerraGroup Documentation locations appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T20:41:33.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/all-escape-from-tarkov-season-2-terragroup-documentation-locations/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2c7076e17a15ba97",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\nComments URL: https://news.ycombinator.com/item?id=51065904\nPoints: 80\n# Comments: 3",
+    "publishedAt": "2026-12-26T20:01:22.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cd25b9794321656b",
+    "title": "Even Though I’m a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiance Is Fun",
+    "url": "https://www.siliconera.com/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-is-fun/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The Even Though I’m a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiance manga follows some isekai otome villainess tropes, but feels unique.",
+    "publishedAt": "2026-12-26T20:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.254Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fiance-is-fun/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "b03ab8e6f8e4e563",
+    "title": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
+    "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "And other legendary adventures.\n\nOver the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026. This article was originally published in M",
+    "publishedAt": "2026-12-26T20:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "33835eb3741e0afa",
+    "title": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+    "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "But I did.\nPlatinum Trophy #42: Sonic Frontiers\nDate Earned: 25th November 2022\nRead the full article on pushsquare.com",
+    "publishedAt": "2026-12-26T20:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.544Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "cf5fb6807a740af6",
+    "title": "Emergency-physician association urges Rockstar to remove GTA 6 scenes depicting violence against hospital staff",
+    "url": "https://www.destructoid.com/gta-6-acep-complaint/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The requests are egregious, to be honest. \nThe post Emergency-physician association urges Rockstar to remove GTA 6 scenes depicting violence against hospital staff appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T19:46:03.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/gta-6-acep-complaint/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "408e141a3317e9ca",
+    "title": "Roblox settles 2025 child safety lawsuit with a $75 million payment to Texas",
+    "url": "https://www.destructoid.com/roblox-settlement-texas/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The settlement requires the corporation to implement sweeping changes. \nThe post Roblox settles 2025 child safety lawsuit with a $75 million payment to Texas appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T19:25:29.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/roblox-settlement-texas/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "f268e13a662ab09c",
+    "title": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 – Leonida Man: Episode 4",
+    "url": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "The Leonida Man is back, and it’s finally time to lock in his fit. Join Jake, Rob, and Jason as they rob the hardworking citizens of Vice City while hunting for the perfect wardrobe.",
+    "publishedAt": "2026-12-26T19:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.337Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e159a7874d1e91cd",
+    "title": "The Best Thing About GTA 6 Is That It Sounds Like Home",
+    "url": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "This story is part of GameSpot’s Best Of 2026 celebration, in which we look back on our favorite games, moments, characters, and more.\n\"We got El Alfa in GTA 6,\" I texted my older brother. \"Oh my god ",
+    "publishedAt": "2026-12-26T19:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.337Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "db7aca32fb594a1d",
+    "title": "Fortnite gathers Lord of the Rings’ Fellowship to fight Sauron as the final boss of 2026",
+    "url": "https://www.destructoid.com/lotr-fortnite-event/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "One event to rule them all. \nThe post Fortnite gathers Lord of the Rings’ Fellowship to fight Sauron as the final boss of 2026 appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T18:40:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/lotr-fortnite-event/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "4323d7f063e522b2",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "政策法规",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "publishedAt": "2026-12-26T18:25:12.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.375Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9f146e8277a98b8c",
+    "title": "All Escape from Tarkov: UNTAR Control achievements and how to complete them",
+    "url": "https://www.destructoid.com/all-escape-from-tarkov-untar-control-achievements-and-how-to-complete-them/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Some of these acheivements! \nThe post All Escape from Tarkov: UNTAR Control achievements and how to complete them appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T18:01:21.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/all-escape-from-tarkov-untar-control-achievements-and-how-to-complete-them/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7957df2515861ccf",
+    "title": "Which Snowball Showdown team should you join in Minecraft",
+    "url": "https://www.destructoid.com/which-snowball-showdown-team-should-you-join-in-minecraft/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Time to make a pick! \nThe post Which Snowball Showdown team should you join in Minecraft appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/which-snowball-showdown-team-should-you-join-in-minecraft/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "0faedb8e1822fc8f",
+    "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
+    "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The Adventure of Link cables.\nAbout this time last year, the Nintendo Life team unleashed their 2026 predictions into the world, and under ‘Switch Online Additions’ Gavin offered up the following:\n\n“I",
+    "publishedAt": "2026-12-26T18:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3f483554b01dc027",
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "技术趋势",
+    "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 163\n# Comments: 76",
+    "publishedAt": "2026-12-26T17:35:31.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "45cdc552181d9f31",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51062875\nPoints: 865\n# Comments: 364",
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "bfcd2d7d8ac60037",
+    "title": "How BART Works",
+    "url": "https://gaissmai.github.io/bart/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "技术趋势",
+    "summary": "Article URL: https://gaissmai.github.io/bart/\nComments URL: https://news.ycombinator.com/item?id=51062572\nPoints: 25\n# Comments: 15",
+    "publishedAt": "2026-12-26T16:00:24.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://gaissmai.github.io/bart/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "d9eb71eccb1066ad",
+    "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
+    "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
+    "source": {
+      "name": "Gematsu",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Entergram has announced a console game based on the anime series Even the Student Council …",
+    "publishedAt": "2026-12-26T16:00:21.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.384Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3167f11130a9c9d4",
+    "title": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
+    "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "S-Game debuts with an S rank.\nPhantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commend",
+    "publishedAt": "2026-12-26T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.544Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "5fe2642ab3da3bfe",
+    "title": "Talking Point: Which Xbox Games Have You Managed To Finish In 2026?",
+    "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-have-you-managed-to-finish-in-2026",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Reaching the credits.\nSo, with Christmas out the way and just a few days left of 2026 to go, we thought this would be a good opportunity to ask about the games you've played this year - and more speci",
+    "publishedAt": "2026-12-26T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.686Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/features/talking-point-which-xbox-games-have-you-managed-to-finish-in-2026"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "5ba86e302597d28f",
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a not",
+    "publishedAt": "2026-12-26T16:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.375Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "e81b43a442df600c",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing ",
+    "publishedAt": "2026-12-26T15:10:46.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51061881"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "37cc3299e3c648ee",
+    "title": "最后一期，核周报 12.26",
+    "url": "https://www.gcores.com/radios/223718",
+    "source": {
+      "name": "机核",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "本期时间轴制作：西楼\n本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
+    "publishedAt": "2026-12-26T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:25.746Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "机核",
+        "url": "https://www.gcores.com/radios/223718"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "3d3688a4f1232916",
+    "title": "Titanfall 2’s VR Mod Is The Best VR Game I’ve Ever Played",
+    "url": "https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "This story is part of GameSpot’s Best Of 2026 celebration, in which we look back on our favorite games, moments, characters, and more.\nI am laying on the floor of my best friend's living room, feeling",
+    "publishedAt": "2026-12-26T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.337Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "99d03134eedc0fec",
+    "title": "Feature: Nintendo Life's Alternative Game Awards 2026",
+    "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Odds and nods.\nIt's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.\nWe've slimmed things down this year, so if you're stuffed to the brim with mince pies ",
+    "publishedAt": "2026-12-26T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c03fc58929f7997f",
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "source": {
+      "name": "TechCrunch",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "publishedAt": "2026-12-26T15:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.375Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "abf7fd7c871abb0c",
+    "title": "The bitter lesson of biology: Compute doesn’t always win",
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\nComments URL: https://news.ycombinator.com/item?id=51061657\nPoints: 319\n# Comments: 344",
+    "publishedAt": "2026-12-26T14:51:39.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2771132000d6d048",
+    "title": "Million Depth Feels Like a Much Deeper Game After Updates",
+    "url": "https://www.siliconera.com/million-depth-feels-like-a-much-deeper-game-after-updates/",
+    "source": {
+      "name": "Siliconera",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Million Depth is a roguelike worth revisiting whether someone's playing on the PC again or just coming to it on the Switch.",
+    "publishedAt": "2026-12-26T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.254Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Siliconera",
+        "url": "https://www.siliconera.com/million-depth-feels-like-a-much-deeper-game-after-updates/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "912dfd800edaba7f",
+    "title": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
+    "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
+    "source": {
+      "name": "Push Square",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "We hardly knew ye.\nAs Sony’s deadline for physical games gets agonisingly close, these articles about delisted games are only going to grow in importance.\nI’ve made it my mission to collate every upco",
+    "publishedAt": "2026-12-26T14:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.544Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "699c3c38bef265ad",
+    "title": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "综合",
+    "summary": "Article URL: https://namios.dev/#\nComments URL: https://news.ycombinator.com/item?id=51060641\nPoints: 340\n# Comments: 176",
+    "publishedAt": "2026-12-26T13:08:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://namios.dev/#"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "8eb51abfd6e3334c",
+    "title": "Feature: The Bittersweet Business Of Recalling Pokémania",
+    "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
+    "source": {
+      "name": "Nintendo Life",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Trying to find Pallet Town.\n2026 marked three decades of Pocket Monsters. To cap off our Pokémon 30th anniversary coverage for the year, Nile takes us back to the very beginning...\n\nWhen I think back ",
+    "publishedAt": "2026-12-26T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.654Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Nintendo Life",
+        "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1433cdaa791f40b3",
+    "title": "These Six Games Are Coming To Xbox Next Week (December 28-31)",
+    "url": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "The final new releases of 2026.\nWelcome to your Xbox games roundup for December 28-31! It's obviously very quiet for new Xbox releases over the final few days of the year, but we do still have a few g",
+    "publishedAt": "2026-12-26T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.686Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "5033ff6cca0bb966",
+    "title": "One company says Congress just gave it a green light for deep-sea mining",
+    "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026. | Photo: Getty Images\t\n\nThe Trump administra",
+    "publishedAt": "2026-12-26T13:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:08.902Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "1142682a7149de9d",
+    "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Private equity firm ICG has agreed to hand control of outsourcing firm Konecta to its founders and its lenders, in a deal that will cut all of the company’s senior loans and inject money, according to",
+    "publishedAt": "2026-12-26T12:17:06.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.458Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "15a35ea4dfcf5b1f",
+    "title": "Escape from Tarkov Season 2: UNTAR Control patch notes",
+    "url": "https://www.destructoid.com/escape-from-tarkov-season-2-untar-control-patch-notes/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Massive season ahead! \nThe post Escape from Tarkov Season 2: UNTAR Control patch notes appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T12:15:01.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/escape-from-tarkov-season-2-untar-control-patch-notes/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7310afa6bb879684",
+    "title": "Feature: What Are You Playing This Weekend? (December 26-27)",
+    "url": "https://www.purexbox.com/features/what-are-you-playing-this-weekend-december-26-27",
+    "source": {
+      "name": "Pure Xbox",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Any new Christmas presents of the Xbox variety?\nChristmas is over, and now it's time for the weekend! We're taking things very slowly here at Pure Xbox for the next few days, and using this opportunit",
+    "publishedAt": "2026-12-26T12:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.686Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Pure Xbox",
+        "url": "https://www.purexbox.com/features/what-are-you-playing-this-weekend-december-26-27"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "a1864552dfcfb50c",
+    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "source": {
+      "name": "The Verge",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before",
+    "publishedAt": "2026-12-26T12:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:08.902Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "9aa0e9c4a904e11d",
+    "title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
+    "url": "https://www.gcores.com/articles/224044",
+    "source": {
+      "name": "机核",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Battlestate Games发布《逃离塔科夫》大型更新，开启第二赛季“UNTAR”之手，同时推出《逃离塔科夫：竞技场》0.7.0跨年版本更新。《逃离塔科夫》带来全新地图“尽头”及Boss“Povodyr”、新武器FAMAS及G3，以及GPS定位、弹匣相关动作动画和物品栏操作选项拓展等一系列全新游戏机制和体验优化。《竞技场》则新增登机口和52层两张全新地图，并带来基于RenderStack技术",
+    "publishedAt": "2026-12-26T11:12:53.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:25.746Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "机核",
+        "url": "https://www.gcores.com/articles/224044"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "9f720383a54a8f73",
+    "title": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\nComments URL: https://news.ycombinator.com/item?id=51059804\nPoints: 151\n# Comments: 164",
+    "publishedAt": "2026-12-26T11:10:31.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "77a3e1dbd9b66e14",
+    "title": "Fortnite Winterfest Infinite Hours and Double XP Day timings and boosts",
+    "url": "https://www.destructoid.com/fortnite-winterfest-infinite-hours-and-double-xp-day-timings-and-boosts/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Time to play! \nThe post Fortnite Winterfest Infinite Hours and Double XP Day timings and boosts appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T11:04:50.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/fortnite-winterfest-infinite-hours-and-double-xp-day-timings-and-boosts/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2e2b71a06ef1ae34",
+    "title": "The evolution of music mogul Lyor Cohen",
+    "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
+    "publishedAt": "2026-12-26T11:00:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.223Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "19acaeb322fc2559",
+    "title": "All Escape from Tarkov Season 2: UNTAR Control modifiers",
+    "url": "https://www.destructoid.com/all-escape-from-tarkov-season-2-untar-control-modifiers/",
+    "source": {
+      "name": "Destructoid",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "投融资/并购",
+    "summary": "Changing how you play! \nThe post All Escape from Tarkov Season 2: UNTAR Control modifiers appeared first on Destructoid.",
+    "publishedAt": "2026-12-26T09:29:09.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.194Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Destructoid",
+        "url": "https://www.destructoid.com/all-escape-from-tarkov-season-2-untar-control-modifiers/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c15f71ac738f321a",
+    "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+    "source": {
+      "name": "Bloomberg - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "新品发布",
+    "summary": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over the data breach.",
+    "publishedAt": "2026-12-26T09:10:18.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.458Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Bloomberg - Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "2a8843a397a061a8",
+    "title": "Love Eternal Has One Of The Best (And Weirdest) Genre Mash Ups Of 2026",
+    "url": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/",
+    "source": {
+      "name": "GameSpot",
+      "region": "en",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "This story is part of GameSpot’s Best Of 2026 celebration, in which we look back on our favorite games, moments, characters, and more.\nOf all the memorable and moving games this year, whether indie or",
+    "publishedAt": "2026-12-26T09:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.337Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameSpot",
+        "url": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "83e34cfa249d2c6d",
+    "title": "Moonotype: A font that runs Lua",
+    "url": "https://moonotype.jross.dev/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://moonotype.jross.dev/\nComments URL: https://news.ycombinator.com/item?id=51058779\nPoints: 94\n# Comments: 17",
+    "publishedAt": "2026-12-26T08:22:22.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://moonotype.jross.dev/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "7921737e25ee16be",
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "投融资/并购",
+    "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\nComments URL: https://news.ycombinator.com/item?id=51057952\nPoints: 196\n# Comments: 50",
+    "publishedAt": "2026-12-26T06:07:48.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "674ea8761350c701",
+    "title": "Mexico’s drive to build a chip sector on back of AI boom",
+    "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+    "publishedAt": "2026-12-26T05:00:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.223Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "6a09e8507de830b0",
+    "title": "Luxury yachts prove no safe harbour from cyber attack",
+    "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "技术趋势",
+    "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+    "publishedAt": "2026-12-26T05:00:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.223Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "3298cc4b2b049926",
+    "title": "Amazon falls further behind Starlink in satellite internet race",
+    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+    "source": {
+      "name": "Financial Times - Tech",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+    "publishedAt": "2026-12-26T05:00:10.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.223Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Financial Times - Tech",
+        "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "575dd8be96c9b71b",
+    "title": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】",
+    "url": "http://www.gamelook.com.cn/2026/12/609563/",
+    "source": {
+      "name": "GameLook",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Astra 6.3 发布有一段时间了，我最近经常刷到网上分享的 3D 影视级渲染视频、3D 游戏视频。 看久了，难免手痒。 所以我也拿 Astra 6.3 跑了一款模仿《怪物猎人》...",
+    "publishedAt": "2026-12-26T01:47:20.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:25.868Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "GameLook",
+        "url": "http://www.gamelook.com.cn/2026/12/609563/"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "770d7f9cca48f893",
+    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "source": {
+      "name": "Hacker News",
+      "region": "en",
+      "type": "ai-tech"
+    },
+    "category": "新品发布",
+    "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial\nComments URL: https://news.ycombinator.com/item?id=51055663\nPoints: 27",
+    "publishedAt": "2026-12-26T00:31:37.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:10.402Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "Hacker News",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+      }
+    ],
+    "originalLanguage": "en"
+  },
+  {
+    "id": "c78b23850ed62b16",
+    "title": "游游多携手《异人之下》游戏开展首发合作，三城主题门店与百家网吧同步开放",
+    "url": "https://www.gameres.com/901204037.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "12月17日《异人之下》游戏上线，腾讯应用宝游游多与其开展首发合作，线上推出菜单活动，线下落地沈阳、广州、雄安三城主题门店并覆盖百家网吧，后续将持续推进相关合作。",
+    "publishedAt": "2026-12-25T09:00:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204037.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "bd74850cf6ef8227",
+    "title": "0707kf开服表：传奇页游玩家找新服的第一站",
+    "url": "https://www.gameres.com/901204036.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "0707kf开服表是专注网页游戏的开服信息平台，实时更新传奇、仙侠、三国等品类开服信息，支持搜索筛选，信息真实可查，方便玩家找新服。",
+    "publishedAt": "2026-12-25T08:20:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204036.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "13248fee6b61d5d6",
+    "title": "对画·《记忆管理局》导演&制片丨幸好，还有人愿意花6年时间做7集这样的动画！",
+    "url": "https://www.gcores.com/radios/224035",
+    "source": {
+      "name": "机核",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "我跟书宇加上微信有一年多了。好不容易盼到开播，我跑去跟人家说恭喜。至于录节目这事儿，咱再等等，等七集全上了再聊。\n结果一等就等了好久，等到这部作品的两位导演和制片人坐在我面前。\n聊到最后，书宇说，他今年28岁了，坐在这儿，感觉14岁就在昨天，而在这个越来越快，越来越不确定的时代里，这场对话却意外的让一切都慢了下来。《记忆管理局》或许是这群年轻人第一部商业作品，但我却希望与他们从更早爱上动漫的那一刻",
+    "publishedAt": "2026-12-25T07:39:04.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:25.746Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "机核",
+        "url": "https://www.gcores.com/radios/224035"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "392408111866c0a0",
+    "title": "瀚海狂沙，双旦剪彩！《远征OL》12月25日争霸赛新区盛大开启！",
+    "url": "https://www.gameres.com/901204032.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "《远征OL》12月25日开启「流沙」争霸赛新区，推出荒漠求生3人小队竞技玩法，支持双端互通，同步上线多重双旦福利，新区首周享多倍奖励。",
+    "publishedAt": "2026-12-25T06:53:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204032.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "5f55184668157d0b",
+    "title": "《无限大》在 TapTap 独家开启线下试玩招募，1月10日上海见",
+    "url": "https://www.gameres.com/901204031.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "网易都市开放世界RPG《无限大》距2027年1月15日全球上线不足一月，TapTap独家主办的上线前唯一移动端线下试玩定于1月10日上海举办，招募至2027年1月5日，玩家可前往TapTap游戏详情页报名。",
+    "publishedAt": "2026-12-25T05:29:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204031.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "833553f3fe7e0279",
+    "title": "​葫芦洞天，妖趣万千！《长安幻想》四周年资料片 “妖灵洞天” 今日重磅开启！",
+    "url": "https://www.gameres.com/901204023.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "《长安幻想》四周年资料片“妖灵洞天”今日上线，推出全新妖灵养成机制、可自定义成长的特殊妖灵星萤、焕新外观及海量福利，同步开启达人共创、线下赛事与玩家团建活动。",
+    "publishedAt": "2026-12-25T02:14:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204023.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "e532a0bfea76a525",
+    "title": "前作十年长青后，心动给自己选了条最费劲的迭代路线",
+    "url": "https://www.gameres.com/901204022.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "心动网络在RO IP前作十年长青基础上，推出《仙境传说 守护永恒的爱2》，选择开发难度更高的无缝开放世界路线，从世界与自由维度重构RO内核，探索经典IP迭代路径。",
+    "publishedAt": "2026-12-25T01:34:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204022.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "b05d6dc935397597",
+    "title": "策略升维、门槛下探，B站新游首日杀进了畅销榜前四",
+    "url": "https://www.gameres.com/901204021.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "B站新游《三国志：王道天下》公测首日冲进国区iOS游戏畅销榜前四，产品走高规格研发、低入局门槛路线，升级战场策略玩法，配套搭建玩家生态。",
+    "publishedAt": "2026-12-25T01:13:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204021.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "c8b6e35f471a18b3",
+    "title": "2027年IAA新政发布！互动玩法额外激励40%、回流方案升级",
+    "url": "https://www.gameres.com/901204020.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "微信小游戏自2027年1月1日起实行新版IAA广告变现激励方案，回流用户认定门槛降至＞30日，新增互动玩法激励，符合要求的游戏最高可享40%广告金。",
+    "publishedAt": "2026-12-24T07:39:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204020.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "a8237a67f5a63174",
+    "title": "金陵竞逐，青春当燃：2026中国移动校园电竞联赛年度总决赛启幕",
+    "url": "https://www.gameres.com/901204019.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "电竞/直播",
+    "summary": "2026中国移动校园电竞联赛年度总决赛12月24日于南京开赛，设七大赛项，80支队伍参赛，26日将举办电竞狂欢夜，多位嘉宾亮相，同步配套室内嘉年华等活动。",
+    "publishedAt": "2026-12-24T05:31:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204019.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "af570ae46b021102",
+    "title": "光荣正版授权！全新策略旗舰SLG《三国志：王道天下》今日公测",
+    "url": "https://www.gameres.com/901204017.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "光荣特库摩正版授权、哔哩哔哩游戏发行的全新策略旗舰SLG《三国志：王道天下》今日全平台公测，具备3D焕新、立体战场等特色，同步推出多重公测福利及跨界联动。",
+    "publishedAt": "2026-12-24T02:27:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204017.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "39006cd5a2d6c47e",
+    "title": "角色小小能力超多，从鼠鼠奇旅看题材更多可行性",
+    "url": "https://www.gameres.com/901204011.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "介绍《Hela：鼠鼠奇旅》的玩法设计、市场口碑与多人模式亮点，梳理鼠鼠题材游戏的四类创作路径，探讨该题材的更多可行性。",
+    "publishedAt": "2026-12-24T01:14:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204011.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "c66f687dc8d62b9d",
+    "title": "从生存恐怖到动作潜行，一家成立10年的意大利工作室寻求突破",
+    "url": "https://www.gameres.com/901204010.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "成立10年的意大利独立工作室Stormind Games完结生存恐怖《修道院》系列后，推出动作潜行新作《暗塑者：凯撒》，延续潜行核心理念，尝试抢先体验模式，布局多类研发项目。",
+    "publishedAt": "2026-12-24T01:09:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204010.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "0ba2f92ac6ee4865",
+    "title": "对话 Unity 首席人工智能官：Vector 上线 18 个月， AI 获客算法演进背后的取舍",
+    "url": "https://www.gameres.com/901204009.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "Unity首席人工智能官Felix Thé在Vector上线18个月之际，分享其产品演进取舍、D28 ROAS表现、数据壁垒及生态未来布局等内容。",
+    "publishedAt": "2026-12-23T09:41:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204009.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "ffdb98f71d697145",
+    "title": "共话流量突破，国产3A如何走向世界 全球游戏出海营销论坛圆满举办",
+    "url": "https://www.gameres.com/901204008.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "技术趋势",
+    "summary": "12月16日，全球游戏出海营销论坛在上海举办，多位行业嘉宾围绕获客增长、AI应用、市场洞察等分享经验，还设圆桌探讨国产3A全球发展。",
+    "publishedAt": "2026-12-23T09:36:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204008.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "8afe5583735d45c2",
+    "title": "谁能拿到今年游戏圈大结果？大赏玩家奖投票正式开启！",
+    "url": "https://www.gameres.com/901204007.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "2026 TapTap年度游戏大赏玩家奖投票正式开启，9项奖项100%由玩家票选，同步公布专业奖入围名单、更新嘉宾阵容，颁奖礼将揭晓最终结果。",
+    "publishedAt": "2026-12-23T09:35:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204007.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "212744a033260613",
+    "title": "从3D场景到人物细节：Claude Opus 5.6 与 N4D 3.0各自擅长什么？",
+    "url": "https://www.gameres.com/901204006.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "技术趋势",
+    "summary": "对比Claude Opus 5.6与N4D 3.0的AI 3D创作能力，前者长于场景搭建、空间理解，后者侧重人物细节、高精度建模与贴图，代表两类创作路径。",
+    "publishedAt": "2026-12-23T08:35:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204006.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "f2dce82ada9f92da",
+    "title": "从并肩作战到登上更高舞台！AQ晋级VCT启点赛，技嘉AORUS硬核护航",
+    "url": "https://www.gameres.com/901204005.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "产业动态",
+    "summary": "无畏契约AQ战队成功晋级VCT CN 2027启点赛，战略合作伙伴技嘉AORUS以硬件保障、联名产品等硬核实力护航其成长，同时推出专业电竞硬件惠及玩家。",
+    "publishedAt": "2026-12-23T06:28:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204005.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "c97a5ba24a6d8bff",
+    "title": "《坦克世界》“灵珠降世”上线：VIII级轮式金币轻坦“烽轮凌霄”登场",
+    "url": "https://www.gameres.com/901204000.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "《坦克世界》12月22日开启“灵珠降世”冬季活动，持续至2027年1月11日，核心奖励为VIII级F系金币轻坦“烽轮凌霄”，介绍了该坦克性能及抽奖获取方式。",
+    "publishedAt": "2026-12-23T01:41:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901204000.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "91db91a1a46ace78",
+    "title": "从生活化入手，这个抓宠赛道它能走得通吗？",
+    "url": "https://www.gameres.com/901203998.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "以《崩坏：因缘精灵》为样本，从美术设计、玩法重构两大维度，分析其在抓宠赛道走生活化路线的差异化探索思路。",
+    "publishedAt": "2026-12-23T01:25:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901203998.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "09a6061d04d3c869",
+    "title": "2027开年首作！东方仙诡MMO《七界梦谭》定档1月8日公测",
+    "url": "https://www.gameres.com/901203997.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "东方仙诡MMO《七界梦谭》定档2027年1月8日上线多平台，全平台预约破两千万，主打仙诡题材，创新化形、空战、野外玩法，团队具备资深MMO研发经验。",
+    "publishedAt": "2026-12-22T11:06:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901203997.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "b743aef0f6694135",
+    "title": "《星塔旅人》圣诞活动“雪夜对决·梦幻舞台的嫌疑人X”限时开启，限定5星旅人【小禾（圣夜）】甜蜜登场，共赴冬日心动之约！",
+    "url": "https://www.gameres.com/901203995.html",
+    "source": {
+      "name": "游资网",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "新品发布",
+    "summary": "《星塔旅人》于12月22日开启圣诞限时活动，推出限定5星旅人小禾（圣夜）与限定秘纹，更新玩法并上线三重节日福利。",
+    "publishedAt": "2026-12-22T08:33:00.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:24.664Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "游资网",
+        "url": "https://www.gameres.com/901203995.html"
+      }
+    ],
+    "originalLanguage": "zh"
+  },
+  {
+    "id": "d6275eefe82cbea8",
+    "title": "Executive Interview: Hyro",
+    "url": "https://www.cbinsights.com/research/executive-interview-hyro/",
+    "source": {
+      "name": "CB Insights",
+      "region": "en",
+      "type": "investment"
+    },
+    "category": "投融资/并购",
+    "summary": "Rom Cohen, Co-Founder and COO of Hyro, tells CB Insights how they view the market, customer needs, and their company.   Across your customer base, about what percentage of incoming calls are resolved ",
+    "publishedAt": "2026-12-17T04:59:33.000Z",
+    "tags": [],
+    "fetchedAt": "2026-12-27T04:33:09.397Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "CB Insights",
+        "url": "https://www.cbinsights.com/research/executive-interview-hyro/"
+      }
+    ],
+    "originalLanguage": "en"
   }
 ]
