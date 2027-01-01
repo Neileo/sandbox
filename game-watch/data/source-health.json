@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T18:34:05.624Z",
+  "checkedAt": "2027-01-01T09:16:11.693Z",
   "results": [
     {
       "id": "gamelook",
@@ -7,7 +7,7 @@
       "feedUrl": "http://www.gamelook.com.cn/feed",
       "status": 301,
       "ok": true,
-      "latencyMs": 2309,
+      "latencyMs": 1074,
       "error": null
     },
     {
@@ -16,7 +16,7 @@
       "feedUrl": "https://youxiputao.com/feed",
       "status": 404,
       "ok": false,
-      "latencyMs": 1661,
+      "latencyMs": 1555,
       "error": null
     },
     {
@@ -25,17 +25,17 @@
       "feedUrl": "https://www.gameres.com/rss.xml",
       "status": 403,
       "ok": false,
-      "latencyMs": 2238,
+      "latencyMs": 1567,
       "error": null
     },
     {
       "id": "youxituoluo",
       "name": "游戏陀螺",
       "feedUrl": "https://www.youxituoluo.com/feed",
-      "status": 0,
-      "ok": false,
-      "latencyMs": null,
-      "error": "timeout"
+      "status": 200,
+      "ok": true,
+      "latencyMs": 4771,
+      "error": null
     },
     {
       "id": "36kr-game",
@@ -43,7 +43,7 @@
       "feedUrl": "https://36kr.com/feed?cid=3",
       "status": 200,
       "ok": true,
-      "latencyMs": 1605,
+      "latencyMs": 1925,
       "error": null
     },
     {
@@ -68,10 +68,10 @@
       "id": "chuapp",
       "name": "触乐",
       "feedUrl": "https://www.chuapp.com/feed",
-      "status": 0,
+      "status": 502,
       "ok": false,
-      "latencyMs": null,
-      "error": "socket hang up"
+      "latencyMs": 2707,
+      "error": null
     },
     {
       "id": "g-cores",
@@ -79,7 +79,7 @@
       "feedUrl": "https://www.gcores.com/rss",
       "status": 200,
       "ok": true,
-      "latencyMs": 1934,
+      "latencyMs": 2844,
       "error": null
     },
     {
@@ -88,7 +88,7 @@
       "feedUrl": "https://www.yystv.cn/rss/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 2122,
+      "latencyMs": 3073,
       "error": null
     },
     {
@@ -97,7 +97,7 @@
       "feedUrl": "https://toucharcade.com/feed",
       "status": 503,
       "ok": false,
-      "latencyMs": 1359,
+      "latencyMs": 1964,
       "error": null
     },
     {
@@ -106,7 +106,7 @@
       "feedUrl": "https://www.videogameschronicle.com/feed",
       "status": 301,
       "ok": true,
-      "latencyMs": 1568,
+      "latencyMs": 2370,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "feedUrl": "https://rsshub.app/bilibili/fav/928022",
       "status": 403,
       "ok": false,
-      "latencyMs": 1471,
+      "latencyMs": 2164,
       "error": null
     },
     {
@@ -133,7 +133,7 @@
       "feedUrl": "https://www.gamesindustry.biz/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 1589,
+      "latencyMs": 2310,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "feedUrl": "https://feeds.feedburner.com/ign/all",
       "status": 200,
       "ok": true,
-      "latencyMs": 2028,
+      "latencyMs": 2425,
       "error": null
     },
     {
@@ -151,16 +151,16 @@
       "feedUrl": "https://www.eurogamer.net/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 1737,
+      "latencyMs": 2452,
       "error": null
     },
     {
       "id": "kotaku",
       "name": "Kotaku",
       "feedUrl": "https://kotaku.com/rss",
-      "status": 301,
-      "ok": true,
-      "latencyMs": 1787,
+      "status": 403,
+      "ok": false,
+      "latencyMs": 2376,
       "error": null
     },
     {
@@ -178,7 +178,7 @@
       "feedUrl": "https://www.pcgamer.com/rss/",
       "status": 200,
       "ok": true,
-      "latencyMs": 1798,
+      "latencyMs": 2580,
       "error": null
     },
     {
@@ -187,7 +187,7 @@
       "feedUrl": "https://www.rockpapershotgun.com/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 1847,
+      "latencyMs": 2640,
       "error": null
     },
     {
@@ -196,7 +196,7 @@
       "feedUrl": "https://www.gamedeveloper.com/rss.xml",
       "status": 200,
       "ok": true,
-      "latencyMs": 2834,
+      "latencyMs": 2949,
       "error": null
     },
     {
@@ -205,7 +205,7 @@
       "feedUrl": "https://www.gamespot.com/feeds/mashup/",
       "status": 200,
       "ok": true,
-      "latencyMs": 1941,
+      "latencyMs": 2730,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "feedUrl": "https://www.destructoid.com/feed/",
       "status": 200,
       "ok": true,
-      "latencyMs": 1923,
+      "latencyMs": 2738,
       "error": null
     },
     {
@@ -223,7 +223,7 @@
       "feedUrl": "https://www.gematsu.com/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 2117,
+      "latencyMs": 2875,
       "error": null
     },
     {
@@ -232,7 +232,7 @@
       "feedUrl": "https://www.siliconera.com/feed/",
       "status": 200,
       "ok": true,
-      "latencyMs": 2012,
+      "latencyMs": 2778,
       "error": null
     },
     {
@@ -241,7 +241,7 @@
       "feedUrl": "https://www.nintendolife.com/feeds/latest",
       "status": 200,
       "ok": true,
-      "latencyMs": 2293,
+      "latencyMs": 3061,
       "error": null
     },
     {
@@ -250,7 +250,7 @@
       "feedUrl": "https://www.pushsquare.com/feeds/latest",
       "status": 200,
       "ok": true,
-      "latencyMs": 2274,
+      "latencyMs": 3083,
       "error": null
     },
     {
@@ -259,7 +259,7 @@
       "feedUrl": "https://www.purexbox.com/feeds/latest",
       "status": 200,
       "ok": true,
-      "latencyMs": 2188,
+      "latencyMs": 3082,
       "error": null
     },
     {
@@ -268,7 +268,7 @@
       "feedUrl": "https://www.pocketgamer.com/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 2031,
+      "latencyMs": 2868,
       "error": null
     },
     {
@@ -277,7 +277,7 @@
       "feedUrl": "https://gdconf.com/rss.xml",
       "status": 404,
       "ok": false,
-      "latencyMs": 3712,
+      "latencyMs": 4280,
       "error": null
     },
     {
@@ -286,7 +286,7 @@
       "feedUrl": "https://store.steampowered.com/feeds/news.xml",
       "status": 200,
       "ok": true,
-      "latencyMs": 2258,
+      "latencyMs": 2918,
       "error": null
     },
     {
@@ -295,7 +295,7 @@
       "feedUrl": "https://www.epicgames.com/site/en-US/news-rss",
       "status": 403,
       "ok": false,
-      "latencyMs": 2119,
+      "latencyMs": 2976,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "feedUrl": "https://news.xbox.com/en-us/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 2142,
+      "latencyMs": 3029,
       "error": null
     },
     {
@@ -313,7 +313,7 @@
       "feedUrl": "https://blog.playstation.com/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 2194,
+      "latencyMs": 3152,
       "error": null
     },
     {
@@ -322,7 +322,7 @@
       "feedUrl": "https://blog.unity.com/feed",
       "status": 302,
       "ok": true,
-      "latencyMs": 2468,
+      "latencyMs": 3256,
       "error": null
     },
     {
@@ -331,7 +331,7 @@
       "feedUrl": "https://www.unrealengine.com/en-US/blog-rss",
       "status": 403,
       "ok": false,
-      "latencyMs": 2299,
+      "latencyMs": 3235,
       "error": null
     },
     {
@@ -340,7 +340,7 @@
       "feedUrl": "https://36kr.com/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 3095,
+      "latencyMs": 5075,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "feedUrl": "https://www.chinaventure.com.cn/feed",
       "status": 404,
       "ok": false,
-      "latencyMs": 3473,
+      "latencyMs": 5656,
       "error": null
     },
     {
@@ -358,7 +358,7 @@
       "feedUrl": "https://itjuzi.com/feed",
       "status": 301,
       "ok": true,
-      "latencyMs": 3297,
+      "latencyMs": 4303,
       "error": null
     },
     {
@@ -367,7 +367,7 @@
       "feedUrl": "https://www.cyzone.cn/feed",
       "status": 404,
       "ok": false,
-      "latencyMs": 3561,
+      "latencyMs": 4842,
       "error": null
     },
     {
@@ -385,7 +385,7 @@
       "feedUrl": "https://www.cbinsights.com/blog/feed/",
       "status": 301,
       "ok": true,
-      "latencyMs": 2892,
+      "latencyMs": 4045,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "feedUrl": "https://techcrunch.com/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 2869,
+      "latencyMs": 4005,
       "error": null
     },
     {
@@ -403,7 +403,7 @@
       "feedUrl": "https://venturebeat.com/feed/",
       "status": 429,
       "ok": false,
-      "latencyMs": 2966,
+      "latencyMs": 4098,
       "error": null
     },
     {
@@ -412,7 +412,7 @@
       "feedUrl": "https://news.crunchbase.com/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 2949,
+      "latencyMs": 4191,
       "error": null
     },
     {
@@ -421,7 +421,7 @@
       "feedUrl": "https://pitchbook.com/news/feed",
       "status": 403,
       "ok": false,
-      "latencyMs": 3011,
+      "latencyMs": 4266,
       "error": null
     },
     {
@@ -430,7 +430,7 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "status": 200,
       "ok": true,
-      "latencyMs": 2978,
+      "latencyMs": 4344,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "feedUrl": "https://feeds.bloomberg.com/technology/news.rss",
       "status": 301,
       "ok": true,
-      "latencyMs": 3224,
+      "latencyMs": 4513,
       "error": null
     },
     {
@@ -448,7 +448,7 @@
       "feedUrl": "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml",
       "status": 404,
       "ok": false,
-      "latencyMs": 3430,
+      "latencyMs": 4819,
       "error": null
     },
     {
@@ -457,7 +457,7 @@
       "feedUrl": "https://www.ft.com/technology?format=rss",
       "status": 200,
       "ok": true,
-      "latencyMs": 3355,
+      "latencyMs": 5106,
       "error": null
     },
     {
@@ -466,7 +466,7 @@
       "feedUrl": "https://a16z.com/feed/",
       "status": 404,
       "ok": false,
-      "latencyMs": 3396,
+      "latencyMs": 4802,
       "error": null
     },
     {
@@ -475,7 +475,7 @@
       "feedUrl": "https://lsvp.com/feed/",
       "status": 308,
       "ok": true,
-      "latencyMs": 3266,
+      "latencyMs": 4866,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "feedUrl": "https://naavik.co/feed/",
       "status": 200,
       "ok": true,
-      "latencyMs": 4374,
+      "latencyMs": 5752,
       "error": null
     },
     {
@@ -493,7 +493,7 @@
       "feedUrl": "https://newsletter.gamediscover.co/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 3464,
+      "latencyMs": 5154,
       "error": null
     },
     {
@@ -502,7 +502,7 @@
       "feedUrl": "https://katanagames.substack.com/feed",
       "status": 403,
       "ok": false,
-      "latencyMs": 3244,
+      "latencyMs": 4889,
       "error": null
     },
     {
@@ -511,7 +511,7 @@
       "feedUrl": "https://investgame.net/feed/",
       "status": 200,
       "ok": true,
-      "latencyMs": 3723,
+      "latencyMs": 5301,
       "error": null
     },
     {
@@ -520,7 +520,7 @@
       "feedUrl": "https://newzoo.com/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 3349,
+      "latencyMs": 5009,
       "error": null
     },
     {
@@ -529,7 +529,7 @@
       "feedUrl": "https://sensortower.com/blog/rss",
       "status": 404,
       "ok": false,
-      "latencyMs": 3513,
+      "latencyMs": 5178,
       "error": null
     },
     {
@@ -538,7 +538,7 @@
       "feedUrl": "https://www.data.ai/en/insights/feed/",
       "status": 200,
       "ok": true,
-      "latencyMs": 3731,
+      "latencyMs": 5368,
       "error": null
     },
     {
@@ -547,7 +547,7 @@
       "feedUrl": "https://appmagic.rocks/blog/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 3666,
+      "latencyMs": 5558,
       "error": null
     },
     {
@@ -556,7 +556,7 @@
       "feedUrl": "https://www.circana.com/intelligence/rss/",
       "status": 301,
       "ok": true,
-      "latencyMs": 3699,
+      "latencyMs": 5438,
       "error": null
     },
     {
@@ -565,7 +565,7 @@
       "feedUrl": "https://steamdb.info/blog/feed/",
       "status": 403,
       "ok": false,
-      "latencyMs": 3547,
+      "latencyMs": 5450,
       "error": null
     },
     {
@@ -574,7 +574,7 @@
       "feedUrl": "https://www.statista.com/topics/1551/video-games/feed",
       "status": 403,
       "ok": false,
-      "latencyMs": 3578,
+      "latencyMs": 5490,
       "error": null
     },
     {
@@ -583,7 +583,7 @@
       "feedUrl": "https://www.nielsen.com/insights/feed/",
       "status": 404,
       "ok": false,
-      "latencyMs": 4680,
+      "latencyMs": 6629,
       "error": null
     },
     {
@@ -592,7 +592,7 @@
       "feedUrl": "https://www.ampereanalysis.com/feed",
       "status": 200,
       "ok": true,
-      "latencyMs": 4038,
+      "latencyMs": 5888,
       "error": null
     },
     {
@@ -601,7 +601,7 @@
       "feedUrl": "https://www.midiaresearch.com/blog/feed",
       "status": 404,
       "ok": false,
-      "latencyMs": 4319,
+      "latencyMs": 5938,
       "error": null
     },
     {
@@ -619,7 +619,7 @@
       "feedUrl": "https://www.famitsu.com/feed",
       "status": 404,
       "ok": false,
-      "latencyMs": 4090,
+      "latencyMs": 6180,
       "error": null
     },
     {
@@ -628,7 +628,7 @@
       "feedUrl": "https://huggingface.co/blog/feed.xml",
       "status": 200,
       "ok": true,
-      "latencyMs": 3888,
+      "latencyMs": 5737,
       "error": null
     },
     {
@@ -637,7 +637,7 @@
       "feedUrl": "https://openai.com/blog/rss.xml",
       "status": 307,
       "ok": true,
-      "latencyMs": 3857,
+      "latencyMs": 5726,
       "error": null
     },
     {
@@ -646,7 +646,7 @@
       "feedUrl": "https://stability.ai/blog/rss.xml",
       "status": 403,
       "ok": false,
-      "latencyMs": 3957,
+      "latencyMs": 5736,
       "error": null
     },
     {
@@ -655,7 +655,7 @@
       "feedUrl": "https://developer.nvidia.com/blog/feed/",
       "status": 200,
       "ok": true,
-      "latencyMs": 3968,
+      "latencyMs": 5835,
       "error": null
     },
     {
@@ -664,7 +664,7 @@
       "feedUrl": "https://80.lv/feed/",
       "status": 301,
       "ok": true,
-      "latencyMs": 4061,
+      "latencyMs": 5952,
       "error": null
     },
     {
@@ -673,7 +673,7 @@
       "feedUrl": "https://hnrss.org/frontpage",
       "status": 200,
       "ok": true,
-      "latencyMs": 6374,
+      "latencyMs": 9120,
       "error": null
     }
   ],

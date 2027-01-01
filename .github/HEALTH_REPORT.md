@@ -1,6 +1,6 @@
 # Source Health Report
 
-**Checked:** 2026-12-01T18:34:05.624Z
+**Checked:** 2027-01-01T09:16:11.693Z
 
 | Status | Total | Healthy | Broken |
 |--------|-------|---------|--------|
@@ -12,13 +12,13 @@
 |--------|--------|-------|
 | 游戏葡萄 | 404 | null |
 | 游资网 | 403 | null |
-| 游戏陀螺 | 0 | timeout |
 | 竞核 | 0 | getaddrinfo ENOTFOUND www.jinghegame.com |
 | 手游那点事 | 0 | connect ECONNREFUSED 120.26.54.75:443 |
-| 触乐 | 0 | socket hang up |
+| 触乐 | 502 | null |
 | TouchArcade | 503 | null |
 | 腾讯GWB游戏无界 | 0 | timeout |
 | B站-游戏区 | 403 | null |
+| Kotaku | 403 | null |
 | Polygon | 0 | socket hang up |
 | Pocket Gamer | 403 | null |
 | GDC Vault | 404 | null |
