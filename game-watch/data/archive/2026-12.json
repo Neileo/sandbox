@@ -102561,5 +102561,28 @@
       }
     ],
     "originalLanguage": "en"
+  },
+  {
+    "id": "d39fbcac39aa06b4",
+    "title": "2026全球动漫年终盘点丨这一年，动漫世界发生了什么？",
+    "url": "https://www.gcores.com/radios/224295",
+    "source": {
+      "name": "机核",
+      "region": "zh",
+      "type": "gaming-media"
+    },
+    "category": "综合",
+    "summary": "这期太厉害了，你就听吧～\n新年快乐！",
+    "publishedAt": "2026-12-31T11:18:39.000Z",
+    "tags": [],
+    "fetchedAt": "2027-01-02T04:59:28.304Z",
+    "duplicateOf": null,
+    "sources": [
+      {
+        "name": "机核",
+        "url": "https://www.gcores.com/radios/224295"
+      }
+    ],
+    "originalLanguage": "zh"
   }
 ]
